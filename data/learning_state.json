@@ -1,29 +1,29 @@
 {
   "weights": {
-    "potential_undervalued": 0.469,
-    "analyst_consensus_bullish": 0.4784,
-    "price_target_upside": 0.4772,
-    "rsi_overbought": 0.5749,
-    "early_movement": 0.518,
-    "potentially_overvalued": 0.4611,
-    "quality_momentum": 0.5572,
-    "above_sma": 0.4665,
-    "relative_strength_bearish": 0.5332,
-    "analyst_upgrade_trend": 0.5194,
-    "strong_momentum": 0.4857,
-    "news_sentiment": 0.516,
-    "relative_strength_bullish": 0.479,
-    "breakout": 0.4666,
-    "macd_bearish": 0.5063,
-    "rsi_oversold": 0.4347,
-    "below_sma": 0.5312,
-    "breakdown": 0.5482,
-    "analyst_downgrade_trend": 0.5644,
-    "macd_bullish": 0.4566,
-    "bearish_engulfing": 0.5233,
-    "kronos_forecast_down": 0.538,
-    "kronos_forecast_up": 0.4657,
-    "bullish_engulfing": 0.4634,
+    "potential_undervalued": 0.4813,
+    "analyst_consensus_bullish": 0.4933,
+    "price_target_upside": 0.4973,
+    "rsi_overbought": 0.5415,
+    "early_movement": 0.534,
+    "potentially_overvalued": 0.4543,
+    "quality_momentum": 0.6006,
+    "above_sma": 0.4585,
+    "relative_strength_bearish": 0.5034,
+    "analyst_upgrade_trend": 0.5244,
+    "strong_momentum": 0.526,
+    "news_sentiment": 0.5227,
+    "relative_strength_bullish": 0.4916,
+    "breakout": 0.477,
+    "macd_bearish": 0.5051,
+    "rsi_oversold": 0.4465,
+    "below_sma": 0.4976,
+    "breakdown": 0.5294,
+    "analyst_downgrade_trend": 0.5764,
+    "macd_bullish": 0.4661,
+    "bearish_engulfing": 0.5195,
+    "kronos_forecast_down": 0.5109,
+    "kronos_forecast_up": 0.4815,
+    "bullish_engulfing": 0.5089,
     "support_bounce": 0.438,
     "price_target_downside": 0.5681
   },
@@ -84,142 +84,111 @@
       "bearish_engulfing": 0.4592
     },
     "risk_off": {
-      "strong_momentum": 0.4861,
-      "breakout": 0.4689,
-      "relative_strength_bullish": 0.4804,
-      "rsi_overbought": 0.57,
-      "above_sma": 0.4643,
-      "analyst_consensus_bullish": 0.4796,
-      "early_movement": 0.5139,
-      "below_sma": 0.5313,
-      "breakdown": 0.5476,
-      "relative_strength_bearish": 0.5334,
-      "price_target_upside": 0.479,
-      "bearish_engulfing": 0.5239,
-      "rsi_oversold": 0.43,
-      "potentially_overvalued": 0.4641,
-      "analyst_downgrade_trend": 0.55,
-      "analyst_upgrade_trend": 0.5204,
-      "news_sentiment": 0.5143,
-      "kronos_forecast_down": 0.5375,
-      "kronos_forecast_up": 0.4616,
-      "macd_bearish": 0.5065,
-      "potential_undervalued": 0.4719,
-      "macd_bullish": 0.4565,
+      "strong_momentum": 0.5263,
+      "breakout": 0.4788,
+      "relative_strength_bullish": 0.4926,
+      "rsi_overbought": 0.5378,
+      "above_sma": 0.4568,
+      "analyst_consensus_bullish": 0.4942,
+      "early_movement": 0.531,
+      "below_sma": 0.4976,
+      "breakdown": 0.5289,
+      "relative_strength_bearish": 0.5035,
+      "price_target_upside": 0.4986,
+      "bearish_engulfing": 0.5199,
+      "rsi_oversold": 0.443,
+      "potentially_overvalued": 0.4566,
+      "analyst_downgrade_trend": 0.5656,
+      "analyst_upgrade_trend": 0.5251,
+      "news_sentiment": 0.5214,
+      "kronos_forecast_down": 0.5106,
+      "kronos_forecast_up": 0.4784,
+      "macd_bearish": 0.5052,
+      "potential_undervalued": 0.4835,
+      "macd_bullish": 0.466,
       "support_bounce": 0.4395,
-      "quality_momentum": 0.5567,
-      "bullish_engulfing": 0.4675,
+      "quality_momentum": 0.6002,
+      "bullish_engulfing": 0.512,
       "price_target_downside": 0.5897
     }
   },
   "agent_stats": {
     "dd_agent": {
-      "samples": 11506,
-      "wins": 4746,
-      "win_rate": 0.412,
-      "avg_return": 0.146
+      "samples": 11535,
+      "wins": 4762,
+      "win_rate": 0.413,
+      "avg_return": 0.147
     },
     "sentiment_agent": {
-      "samples": 53904,
-      "wins": 20724,
-      "win_rate": 0.384,
-      "avg_return": -0.171
+      "samples": 54055,
+      "wins": 20827,
+      "win_rate": 0.385,
+      "avg_return": -0.168
     },
     "momentum_agent": {
-      "samples": 44909,
-      "wins": 18425,
+      "samples": 44986,
+      "wins": 18451,
       "win_rate": 0.41,
-      "avg_return": -0.042
+      "avg_return": -0.043
     },
     "early_detector": {
-      "samples": 18114,
-      "wins": 7657,
-      "win_rate": 0.423,
-      "avg_return": 0.227
+      "samples": 18171,
+      "wins": 7701,
+      "win_rate": 0.424,
+      "avg_return": 0.231
     },
     "sector_agent": {
-      "samples": 31484,
-      "wins": 12968,
+      "samples": 31534,
+      "wins": 12990,
       "win_rate": 0.412,
-      "avg_return": -0.032
+      "avg_return": -0.033
     },
     "news_scanner": {
-      "samples": 3141,
-      "wins": 1087,
-      "win_rate": 0.346,
-      "avg_return": 0.068
+      "samples": 3153,
+      "wins": 1093,
+      "win_rate": 0.347,
+      "avg_return": 0.072
     },
     "pattern_agent": {
-      "samples": 9126,
-      "wins": 3542,
-      "win_rate": 0.388,
-      "avg_return": -0.117
+      "samples": 9148,
+      "wins": 3554,
+      "win_rate": 0.389,
+      "avg_return": -0.116
     },
     "kronos_agent": {
-      "samples": 18355,
-      "wins": 8903,
+      "samples": 18407,
+      "wins": 8924,
       "win_rate": 0.485,
       "avg_return": 0.123
     }
   },
   "calibration": {
     "bins": {
+      "2": {
+        "n": 68,
+        "mean_conf": 0.505,
+        "mean_acc": 0.559
+      },
       "3": {
-        "n": 260,
-        "mean_conf": 0.679,
-        "mean_acc": 0.485
+        "n": 164,
+        "mean_conf": 0.677,
+        "mean_acc": 0.5
       },
       "4": {
-        "n": 341,
-        "mean_conf": 0.919,
-        "mean_acc": 0.522
-      },
-      "2": {
-        "n": 98,
-        "mean_conf": 0.491,
-        "mean_acc": 0.398
+        "n": 206,
+        "mean_conf": 0.918,
+        "mean_acc": 0.602
       },
       "1": {
-        "n": 22,
+        "n": 12,
         "mean_conf": 0.263,
-        "mean_acc": 0.591
+        "mean_acc": 0.5
       }
     },
-    "ece": 0.2806,
-    "n": 721
+    "ece": 0.224,
+    "n": 450
   },
   "accuracy_history": [
-    {
-      "weights": {
-        "potential_undervalued": 0.4947,
-        "analyst_consensus_bullish": 0.4128,
-        "price_target_upside": 0.474,
-        "rsi_overbought": 0.5381,
-        "early_movement": 0.5205,
-        "potentially_overvalued": 0.5382,
-        "quality_momentum": 0.4218,
-        "above_sma": 0.4581,
-        "relative_strength_bearish": 0.5276,
-        "analyst_upgrade_trend": 0.4825,
-        "strong_momentum": 0.4596,
-        "news_sentiment": 0.4907,
-        "relative_strength_bullish": 0.4746,
-        "breakout": 0.4813,
-        "macd_bearish": 0.4673,
-        "rsi_oversold": 0.506,
-        "below_sma": 0.5049,
-        "breakdown": 0.4668,
-        "analyst_downgrade_trend": 0.5153,
-        "macd_bullish": 0.4689,
-        "bearish_engulfing": 0.4782,
-        "kronos_forecast_down": 0.5203,
-        "kronos_forecast_up": 0.503,
-        "bullish_engulfing": 0.4743,
-        "support_bounce": 0.4403,
-        "price_target_downside": 0.4972
-      },
-      "sample_size": 43
-    },
     {
       "weights": {
         "potential_undervalued": 0.4823,
@@ -6388,6 +6357,37 @@
         "price_target_downside": 0.5681
       },
       "sample_size": 721
+    },
+    {
+      "weights": {
+        "potential_undervalued": 0.4813,
+        "analyst_consensus_bullish": 0.4933,
+        "price_target_upside": 0.4973,
+        "rsi_overbought": 0.5415,
+        "early_movement": 0.534,
+        "potentially_overvalued": 0.4543,
+        "quality_momentum": 0.6006,
+        "above_sma": 0.4585,
+        "relative_strength_bearish": 0.5034,
+        "analyst_upgrade_trend": 0.5244,
+        "strong_momentum": 0.526,
+        "news_sentiment": 0.5227,
+        "relative_strength_bullish": 0.4916,
+        "breakout": 0.477,
+        "macd_bearish": 0.5051,
+        "rsi_oversold": 0.4465,
+        "below_sma": 0.4976,
+        "breakdown": 0.5294,
+        "analyst_downgrade_trend": 0.5764,
+        "macd_bullish": 0.4661,
+        "bearish_engulfing": 0.5195,
+        "kronos_forecast_down": 0.5109,
+        "kronos_forecast_up": 0.4815,
+        "bullish_engulfing": 0.5089,
+        "support_bounce": 0.438,
+        "price_target_downside": 0.5681
+      },
+      "sample_size": 450
     }
   ]
 }
