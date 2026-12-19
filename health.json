@@ -1,0 +1,200 @@
+{
+  "checked_at": "2026-12-19T17:01:24.038530+00:00",
+  "status": "ok",
+  "checks": [
+    {
+      "id": "freshness",
+      "name": "Data freshness",
+      "status": "ok",
+      "detail": "Last scan 12-19 09:59 JST (16h 02m ago). Expected run: 12-19 06:30 JST.",
+      "generated_at": "2026-12-19T00:59:10.605004+00:00"
+    },
+    {
+      "id": "scan_run",
+      "name": "Last scan run",
+      "status": "ok",
+      "detail": "#885 (schedule, attempt 1) 16h 11m ago: succeeded.",
+      "url": "https://github.com/mattappsaibagus-wq/stock-scanner/actions/runs/50420932273"
+    },
+    {
+      "id": "agents",
+      "name": "Agents reporting",
+      "status": "ok",
+      "detail": "All 8 signal agents produced output (agent results: early_detector 38, momentum 64, pattern 20, sector 71, sentiment 87, news_scanner 5, dd 35, kronos 32)."
+    },
+    {
+      "id": "data",
+      "name": "Data sanity",
+      "status": "ok",
+      "detail": "105 recommendations, 120/120 symbols priced. Looks normal."
+    },
+    {
+      "id": "learning",
+      "name": "Learning loop",
+      "status": "ok",
+      "detail": "2560 resolved of 5000 logged calls, accuracy 43.4%."
+    },
+    {
+      "id": "sites",
+      "name": "Live sites",
+      "status": "ok",
+      "detail": "GitHub Pages: up to date (12-19 09:59 JST). Netlify (kaitoisland): up to date (12-19 09:59 JST). Render (tokyostockradar): up to date (12-19 09:59 JST).",
+      "sites": [
+        {
+          "site": "GitHub Pages",
+          "url": "https://mattappsaibagus-wq.github.io/stock-scanner/",
+          "status": "ok"
+        },
+        {
+          "site": "Netlify (kaitoisland)",
+          "url": "https://kaitoisland.netlify.app/",
+          "status": "ok"
+        },
+        {
+          "site": "Render (tokyostockradar)",
+          "url": "https://tokyostockradar.onrender.com/",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "name": "Secrets & warnings",
+      "status": "ok",
+      "detail": "No missing secrets or scan warnings."
+    }
+  ],
+  "fixes": [],
+  "doctor_run": "https://github.com/mattappsaibagus-wq/stock-scanner/actions/runs/50514489698",
+  "history": [
+    {
+      "generated_at": "2026-12-17T00:19:36.906242+00:00",
+      "recs": 104
+    },
+    {
+      "generated_at": "2026-12-17T01:20:58.295269+00:00",
+      "recs": 104
+    },
+    {
+      "generated_at": "2026-12-17T02:03:26.001106+00:00",
+      "recs": 100
+    },
+    {
+      "generated_at": "2026-12-17T02:17:33.173829+00:00",
+      "recs": 99
+    },
+    {
+      "generated_at": "2026-12-17T03:20:22.432433+00:00",
+      "recs": 104
+    },
+    {
+      "generated_at": "2026-12-17T04:18:49.301198+00:00",
+      "recs": 105
+    },
+    {
+      "generated_at": "2026-12-17T05:17:46.176708+00:00",
+      "recs": 103
+    },
+    {
+      "generated_at": "2026-12-17T06:19:29.848318+00:00",
+      "recs": 104
+    },
+    {
+      "generated_at": "2026-12-17T06:54:31.129799+00:00",
+      "recs": 106
+    },
+    {
+      "generated_at": "2026-12-17T09:02:39.662256+00:00",
+      "recs": 106
+    },
+    {
+      "generated_at": "2026-12-17T13:57:22.027218+00:00",
+      "recs": 104
+    },
+    {
+      "generated_at": "2026-12-17T14:09:19.897503+00:00",
+      "recs": 105
+    },
+    {
+      "generated_at": "2026-12-17T19:01:22.876978+00:00",
+      "recs": 110
+    },
+    {
+      "generated_at": "2026-12-17T21:19:48.041615+00:00",
+      "recs": 110
+    },
+    {
+      "generated_at": "2026-12-17T21:30:18.465726+00:00",
+      "recs": 110
+    },
+    {
+      "generated_at": "2026-12-18T00:19:37.814790+00:00",
+      "recs": 102
+    },
+    {
+      "generated_at": "2026-12-18T01:03:39.073937+00:00",
+      "recs": 109
+    },
+    {
+      "generated_at": "2026-12-18T01:17:42.361625+00:00",
+      "recs": 110
+    },
+    {
+      "generated_at": "2026-12-18T02:20:20.844958+00:00",
+      "recs": 108
+    },
+    {
+      "generated_at": "2026-12-18T03:18:45.515579+00:00",
+      "recs": 106
+    },
+    {
+      "generated_at": "2026-12-18T04:18:57.707641+00:00",
+      "recs": 107
+    },
+    {
+      "generated_at": "2026-12-18T05:19:17.644132+00:00",
+      "recs": 109
+    },
+    {
+      "generated_at": "2026-12-18T06:21:08.967853+00:00",
+      "recs": 108
+    },
+    {
+      "generated_at": "2026-12-18T06:52:21.818377+00:00",
+      "recs": 108
+    },
+    {
+      "generated_at": "2026-12-18T08:58:42.523803+00:00",
+      "recs": 108
+    },
+    {
+      "generated_at": "2026-12-18T13:30:54.123104+00:00",
+      "recs": 108
+    },
+    {
+      "generated_at": "2026-12-18T14:09:07.283129+00:00",
+      "recs": 108
+    },
+    {
+      "generated_at": "2026-12-18T18:50:31.242376+00:00",
+      "recs": 99
+    },
+    {
+      "generated_at": "2026-12-18T21:19:41.608367+00:00",
+      "recs": 101
+    },
+    {
+      "generated_at": "2026-12-19T00:59:10.605004+00:00",
+      "recs": 105
+    }
+  ],
+  "state": {
+    "resolved": 2560,
+    "logged": 5000,
+    "resolved_changed_at": "2026-12-19T01:00:31.806016+00:00",
+    "problem_sig": [],
+    "last_dispatch_at": "2026-12-11T23:25:28.723534+00:00",
+    "last_render_at": "2026-12-16T17:11:34.152318+00:00",
+    "last_rerun_id": 50158383876
+  }
+}
