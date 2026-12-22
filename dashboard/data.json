@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T06:55:40.522879+00:00",
+  "generated_at": "2026-12-22T09:44:45.680397+00:00",
   "regime": {
     "regime": "neutral",
-    "vix": 17.0,
+    "vix": 17.6200008392334,
     "spy_trend": "down",
-    "reason": "VIX calm at 17.0; SPY below its 50-day average and trending down",
-    "timestamp": "2026-12-22T06:46:17.209140+00:00"
+    "reason": "VIX calm at 17.6; SPY below its 50-day average and trending down",
+    "timestamp": "2026-12-22T09:35:03.473479+00:00"
   },
   "recommendations": [
     {
@@ -20,7 +20,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521838+00:00",
+      "timestamp": "2026-12-22T09:44:45.679403+00:00",
       "name": "Fanuc",
       "name_jp": "\u30d5\u30a1\u30ca\u30c3\u30af",
       "details": [
@@ -46,55 +46,10 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:17.078140+00:00"
+          "timestamp": "2026-12-22T09:36:04.617105+00:00"
         }
       ],
       "reference_price": 6154.0
-    },
-    {
-      "symbol": "VRT",
-      "action": "BUY",
-      "confidence": 1.0,
-      "signal_count": 2,
-      "alerts": [
-        "sentiment_agent"
-      ],
-      "agents": [
-        "sentiment_agent"
-      ],
-      "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522215+00:00",
-      "name": "Vertiv Holdings",
-      "details": [
-        {
-          "agent": "sentiment_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "analyst_consensus_bullish",
-              "recommendation_mean": 1.44,
-              "recommendation_key": "strong_buy",
-              "num_analysts": 30,
-              "confidence": 1.0
-            },
-            {
-              "type": "price_target_upside",
-              "target_mean": 306.89,
-              "current_price": 195.08,
-              "upside_pct": 57.3,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:59.035436+00:00"
-        }
-      ],
-      "reference_price": 195.0800018310547
     },
     {
       "symbol": "6861.T",
@@ -108,7 +63,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521773+00:00",
+      "timestamp": "2026-12-22T09:44:45.679333+00:00",
       "name": "Keyence",
       "name_jp": "\u30ad\u30fc\u30a8\u30f3\u30b9",
       "details": [
@@ -137,7 +92,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:26.756212+00:00"
+          "timestamp": "2026-12-22T09:35:13.343955+00:00"
         }
       ],
       "reference_price": 15600.0
@@ -158,7 +113,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522211+00:00",
+      "timestamp": "2026-12-22T09:44:45.679775+00:00",
       "name": "Micron Technology",
       "details": [
         {
@@ -179,7 +134,7 @@
             "change_pct": -0.69,
             "high": 807.7000122070312,
             "low": 781.6599731445312,
-            "volume": 26319086,
+            "volume": 26319124,
             "previous_close": 806.3699951171875
           },
           "indicators": null,
@@ -193,7 +148,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:55.673658+00:00"
+          "timestamp": "2026-12-22T09:40:43.952244+00:00"
         },
         {
           "agent": "sector_agent",
@@ -217,7 +172,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:56.092450+00:00"
+          "timestamp": "2026-12-22T09:40:44.355758+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -244,7 +199,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:56.287244+00:00"
+          "timestamp": "2026-12-22T09:40:44.473592+00:00"
         }
       ],
       "reference_price": 800.0
@@ -264,7 +219,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521954+00:00",
+      "timestamp": "2026-12-22T09:44:45.679521+00:00",
       "name": "TDK",
       "name_jp": "TDK",
       "details": [
@@ -290,7 +245,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:49.261473+00:00"
+          "timestamp": "2026-12-22T09:37:35.493585+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -317,7 +272,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:49.505429+00:00"
+          "timestamp": "2026-12-22T09:37:35.716231+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -367,7 +322,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.514490+00:00"
+          "timestamp": "2026-12-22T09:44:45.655141+00:00"
         }
       ],
       "reference_price": 2568.0
@@ -390,7 +345,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522072+00:00",
+      "timestamp": "2026-12-22T09:44:45.679641+00:00",
       "name": "PeptiDream",
       "name_jp": "\u30da\u30d7\u30c1\u30c9\u30ea\u30fc\u30e0",
       "details": [
@@ -420,7 +375,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:19.786929+00:00"
+          "timestamp": "2026-12-22T09:39:06.453261+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -456,7 +411,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:19.788894+00:00"
+          "timestamp": "2026-12-22T09:39:06.455067+00:00"
         },
         {
           "agent": "dd_agent",
@@ -490,7 +445,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:20.997658+00:00"
+          "timestamp": "2026-12-22T09:39:07.739402+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -517,7 +472,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:21.678243+00:00"
+          "timestamp": "2026-12-22T09:39:08.360955+00:00"
         }
       ],
       "reference_price": 1045.0
@@ -537,7 +492,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522170+00:00",
+      "timestamp": "2026-12-22T09:44:45.679735+00:00",
       "name": "Adobe",
       "details": [
         {
@@ -569,7 +524,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:30.683530+00:00"
+          "timestamp": "2026-12-22T09:40:18.638869+00:00"
         },
         {
           "agent": "sector_agent",
@@ -593,7 +548,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:32.043586+00:00"
+          "timestamp": "2026-12-22T09:40:19.958542+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -612,89 +567,10 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:32.137311+00:00"
+          "timestamp": "2026-12-22T09:40:20.064923+00:00"
         }
       ],
       "reference_price": 202.61000061035156
-    },
-    {
-      "symbol": "ZS",
-      "action": "BUY",
-      "confidence": 0.93,
-      "signal_count": 3,
-      "alerts": [
-        "momentum_agent",
-        "sector_agent"
-      ],
-      "agents": [
-        "momentum_agent",
-        "sector_agent"
-      ],
-      "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522224+00:00",
-      "name": "Zscaler",
-      "details": [
-        {
-          "agent": "momentum_agent",
-          "confidence": 0.7,
-          "alert": true,
-          "signals": [
-            {
-              "type": "macd_bullish",
-              "confidence": 0.7
-            },
-            {
-              "type": "above_sma",
-              "confidence": 0.6
-            }
-          ],
-          "price": {
-            "open": 286.19000244140625,
-            "close": 286.19000244140625,
-            "change": 1.739990234375,
-            "change_pct": 0.61,
-            "high": 290.2799987792969,
-            "low": 279.3699951171875,
-            "volume": 1422100,
-            "previous_close": 284.45001220703125
-          },
-          "indicators": {
-            "rsi": 59.22,
-            "macd_signal": "bullish",
-            "sma20": 264.23,
-            "sma50": 236.47
-          },
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:52:02.945634+00:00"
-        },
-        {
-          "agent": "sector_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "relative_strength_bullish",
-              "vs": "Technology",
-              "relative_strength_pct": 20.86,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": {
-            "symbol": "XLK",
-            "label": "Technology",
-            "stock_return_1mo_pct": 24.84,
-            "benchmark_return_1mo_pct": 3.98
-          },
-          "forecast": null,
-          "timestamp": "2026-12-22T06:52:04.184002+00:00"
-        }
-      ],
-      "reference_price": 286.19000244140625
     },
     {
       "symbol": "APP",
@@ -711,7 +587,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522254+00:00",
+      "timestamp": "2026-12-22T09:44:45.679818+00:00",
       "name": "AppLovin",
       "details": [
         {
@@ -743,7 +619,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:22.535269+00:00"
+          "timestamp": "2026-12-22T09:41:10.649482+00:00"
         },
         {
           "agent": "sector_agent",
@@ -767,7 +643,7 @@
             "benchmark_return_1mo_pct": 11.59
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:23.877166+00:00"
+          "timestamp": "2026-12-22T09:41:11.976279+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -787,7 +663,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:23.966405+00:00"
+          "timestamp": "2026-12-22T09:41:12.056020+00:00"
         }
       ],
       "reference_price": 496.1600036621094
@@ -805,7 +681,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522233+00:00",
+      "timestamp": "2026-12-22T09:44:45.679797+00:00",
       "name": "Snowflake",
       "details": [
         {
@@ -830,7 +706,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:09.473604+00:00"
+          "timestamp": "2026-12-22T09:40:57.832682+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -857,7 +733,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:09.568393+00:00"
+          "timestamp": "2026-12-22T09:40:57.915122+00:00"
         }
       ],
       "reference_price": 296.9200134277344
@@ -866,7 +742,7 @@
       "symbol": "HOOD",
       "action": "BUY",
       "confidence": 0.92,
-      "signal_count": 4,
+      "signal_count": 5,
       "alerts": [
         "sector_agent",
         "sentiment_agent"
@@ -877,7 +753,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522241+00:00",
+      "timestamp": "2026-12-22T09:44:45.679806+00:00",
       "name": "Robinhood Markets",
       "details": [
         {
@@ -906,7 +782,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:13.550590+00:00"
+          "timestamp": "2026-12-22T09:41:01.714721+00:00"
         },
         {
           "agent": "sector_agent",
@@ -930,7 +806,7 @@
             "benchmark_return_1mo_pct": -0.87
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:15.277566+00:00"
+          "timestamp": "2026-12-22T09:41:03.556888+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -945,6 +821,12 @@
               "confidence": 0.85294
             },
             {
+              "type": "analyst_upgrade_trend",
+              "upgrades": 1,
+              "downgrades": 0,
+              "confidence": 0.65
+            },
+            {
               "type": "price_target_upside",
               "target_mean": 115.91,
               "current_price": 75.05,
@@ -957,7 +839,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:15.371479+00:00"
+          "timestamp": "2026-12-22T09:41:03.637505+00:00"
         }
       ],
       "reference_price": 75.05000305175781
@@ -966,7 +848,7 @@
       "symbol": "META",
       "action": "BUY",
       "confidence": 0.91,
-      "signal_count": 4,
+      "signal_count": 5,
       "alerts": [
         "sector_agent",
         "sentiment_agent"
@@ -978,7 +860,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522147+00:00",
+      "timestamp": "2026-12-22T09:44:45.679716+00:00",
       "name": "Meta Platforms",
       "details": [
         {
@@ -1010,7 +892,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:17.462974+00:00"
+          "timestamp": "2026-12-22T09:40:04.971990+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -1038,7 +920,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:18.269574+00:00"
+          "timestamp": "2026-12-22T09:40:05.913631+00:00"
         },
         {
           "agent": "sector_agent",
@@ -1062,7 +944,7 @@
             "benchmark_return_1mo_pct": 11.59
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:18.732277+00:00"
+          "timestamp": "2026-12-22T09:40:06.308433+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -1075,6 +957,12 @@
               "recommendation_key": "strong_buy",
               "num_analysts": 59,
               "confidence": 1.0
+            },
+            {
+              "type": "analyst_upgrade_trend",
+              "upgrades": 1,
+              "downgrades": 0,
+              "confidence": 0.65
             }
           ],
           "price": null,
@@ -1082,7 +970,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:18.818348+00:00"
+          "timestamp": "2026-12-22T09:40:06.390998+00:00"
         }
       ],
       "reference_price": 722.489990234375
@@ -1108,7 +996,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522229+00:00",
+      "timestamp": "2026-12-22T09:44:45.679793+00:00",
       "name": "Cloudflare",
       "details": [
         {
@@ -1137,7 +1025,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:05.612196+00:00"
+          "timestamp": "2026-12-22T09:40:53.710687+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -1173,7 +1061,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:05.614204+00:00"
+          "timestamp": "2026-12-22T09:40:53.712433+00:00"
         },
         {
           "agent": "dd_agent",
@@ -1207,7 +1095,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:06.452252+00:00"
+          "timestamp": "2026-12-22T09:40:54.689215+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -1235,7 +1123,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:06.453993+00:00"
+          "timestamp": "2026-12-22T09:40:54.690929+00:00"
         },
         {
           "agent": "sector_agent",
@@ -1259,7 +1147,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:06.859424+00:00"
+          "timestamp": "2026-12-22T09:40:55.076300+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -1285,7 +1173,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:06.946743+00:00"
+          "timestamp": "2026-12-22T09:40:55.157236+00:00"
         }
       ],
       "reference_price": 398.0
@@ -1302,7 +1190,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521935+00:00",
+      "timestamp": "2026-12-22T09:44:45.679500+00:00",
       "name": "Shiseido",
       "name_jp": "\u8cc7\u751f\u5802",
       "details": [
@@ -1328,7 +1216,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:26.041584+00:00"
+          "timestamp": "2026-12-22T09:37:12.258847+00:00"
         }
       ],
       "reference_price": 4109.0
@@ -1346,7 +1234,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521958+00:00",
+      "timestamp": "2026-12-22T09:44:45.679526+00:00",
       "name": "Hoya",
       "name_jp": "HOYA",
       "details": [
@@ -1379,7 +1267,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:50.810397+00:00"
+          "timestamp": "2026-12-22T09:37:37.025428+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -1406,7 +1294,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:52.732131+00:00"
+          "timestamp": "2026-12-22T09:37:38.945292+00:00"
         }
       ],
       "reference_price": 24955.0
@@ -1415,7 +1303,7 @@
       "symbol": "3994.T",
       "action": "SELL",
       "confidence": 0.9,
-      "signal_count": 6,
+      "signal_count": 5,
       "alerts": [
         "early_detector",
         "sector_agent"
@@ -1427,7 +1315,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522054+00:00",
+      "timestamp": "2026-12-22T09:44:45.679623+00:00",
       "name": "Money Forward",
       "name_jp": "\u30de\u30cd\u30fc\u30d5\u30a9\u30ef\u30fc\u30c9",
       "details": [
@@ -1441,11 +1329,6 @@
               "direction": "down",
               "change_pct": -6.67,
               "confidence": 1.0
-            },
-            {
-              "type": "volume_spike",
-              "volume_ratio": 1.64,
-              "confidence": 0.546339930882815
             }
           ],
           "price": {
@@ -1455,14 +1338,14 @@
             "change_pct": -6.67,
             "high": 6112.0,
             "low": 5717.0,
-            "volume": 695600,
+            "volume": 328200,
             "previous_close": 6166.0
           },
           "indicators": null,
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:07.428988+00:00"
+          "timestamp": "2026-12-22T09:38:53.765327+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -1493,7 +1376,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:07.430982+00:00"
+          "timestamp": "2026-12-22T09:38:53.767138+00:00"
         },
         {
           "agent": "dd_agent",
@@ -1518,7 +1401,7 @@
             "change_pct": -6.67,
             "high": 6112.0,
             "low": 5717.0,
-            "volume": 695600,
+            "volume": 328200,
             "previous_close": 6166.0
           },
           "indicators": null,
@@ -1532,7 +1415,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:08.572113+00:00"
+          "timestamp": "2026-12-22T09:38:54.946925+00:00"
         },
         {
           "agent": "sector_agent",
@@ -1556,7 +1439,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:08.979907+00:00"
+          "timestamp": "2026-12-22T09:38:55.348063+00:00"
         }
       ],
       "reference_price": 5755.0
@@ -1576,7 +1459,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522112+00:00",
+      "timestamp": "2026-12-22T09:44:45.679681+00:00",
       "name": "COVER Corporation",
       "name_jp": "\u30ab\u30d0\u30fc",
       "details": [
@@ -1612,7 +1495,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:52.224969+00:00"
+          "timestamp": "2026-12-22T09:39:38.965133+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -1632,7 +1515,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:52.869335+00:00"
+          "timestamp": "2026-12-22T09:39:39.579565+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -1682,7 +1565,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.518278+00:00"
+          "timestamp": "2026-12-22T09:44:45.657995+00:00"
         }
       ],
       "reference_price": 1246.0
@@ -1702,7 +1585,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522258+00:00",
+      "timestamp": "2026-12-22T09:44:45.679823+00:00",
       "name": "Rocket Lab",
       "details": [
         {
@@ -1731,7 +1614,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:25.193703+00:00"
+          "timestamp": "2026-12-22T09:41:13.313358+00:00"
         },
         {
           "agent": "sector_agent",
@@ -1755,7 +1638,7 @@
             "benchmark_return_1mo_pct": 2.97
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:26.513316+00:00"
+          "timestamp": "2026-12-22T09:41:14.555024+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -1782,7 +1665,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:26.600590+00:00"
+          "timestamp": "2026-12-22T09:41:14.632205+00:00"
         }
       ],
       "reference_price": 61.119998931884766
@@ -1805,7 +1688,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522020+00:00",
+      "timestamp": "2026-12-22T09:44:45.679588+00:00",
       "name": "CyberAgent",
       "name_jp": "\u30b5\u30a4\u30d0\u30fc\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8",
       "details": [
@@ -1843,7 +1726,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:42.236435+00:00"
+          "timestamp": "2026-12-22T09:38:28.032665+00:00"
         },
         {
           "agent": "sector_agent",
@@ -1867,7 +1750,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:43.683164+00:00"
+          "timestamp": "2026-12-22T09:38:29.799600+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -1894,7 +1777,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:43.928948+00:00"
+          "timestamp": "2026-12-22T09:38:30.025290+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -1944,7 +1827,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.516042+00:00"
+          "timestamp": "2026-12-22T09:44:45.656300+00:00"
         }
       ],
       "reference_price": 1252.5
@@ -1967,7 +1850,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521888+00:00",
+      "timestamp": "2026-12-22T09:44:45.679440+00:00",
       "name": "Mitsubishi Electric",
       "name_jp": "\u4e09\u83f1\u96fb\u6a5f",
       "details": [
@@ -1997,7 +1880,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:41.757057+00:00"
+          "timestamp": "2026-12-22T09:36:28.730949+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -2033,7 +1916,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:41.759008+00:00"
+          "timestamp": "2026-12-22T09:36:28.732705+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -2061,7 +1944,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:42.923628+00:00"
+          "timestamp": "2026-12-22T09:36:30.073068+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2085,7 +1968,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:43.339355+00:00"
+          "timestamp": "2026-12-22T09:36:30.477542+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -2112,7 +1995,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:43.589475+00:00"
+          "timestamp": "2026-12-22T09:36:30.708169+00:00"
         }
       ],
       "reference_price": 5303.0
@@ -2131,7 +2014,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522156+00:00",
+      "timestamp": "2026-12-22T09:44:45.679726+00:00",
       "name": "Amazon",
       "details": [
         {
@@ -2160,7 +2043,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:23.579423+00:00"
+          "timestamp": "2026-12-22T09:40:11.327106+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2184,7 +2067,7 @@
             "benchmark_return_1mo_pct": 0.75
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:23.972681+00:00"
+          "timestamp": "2026-12-22T09:40:11.724408+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -2211,7 +2094,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:24.098783+00:00"
+          "timestamp": "2026-12-22T09:40:11.841873+00:00"
         }
       ],
       "reference_price": 269.6199951171875
@@ -2232,7 +2115,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522046+00:00",
+      "timestamp": "2026-12-22T09:44:45.679614+00:00",
       "name": "Konica Minolta",
       "name_jp": "\u30b3\u30cb\u30ab\u30df\u30ce\u30eb\u30bf",
       "details": [
@@ -2268,7 +2151,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:02.387817+00:00"
+          "timestamp": "2026-12-22T09:38:48.771592+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2292,7 +2175,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:02.809207+00:00"
+          "timestamp": "2026-12-22T09:38:49.183690+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -2342,7 +2225,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.516982+00:00"
+          "timestamp": "2026-12-22T09:44:45.657004+00:00"
         }
       ],
       "reference_price": 582.0
@@ -2363,7 +2246,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522108+00:00",
+      "timestamp": "2026-12-22T09:44:45.679677+00:00",
       "name": "ANYCOLOR",
       "name_jp": "\u30a8\u30cb\u30fc\u30ab\u30e9\u30fc",
       "details": [
@@ -2396,7 +2279,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:47.969301+00:00"
+          "timestamp": "2026-12-22T09:39:34.689168+00:00"
         },
         {
           "agent": "dd_agent",
@@ -2430,7 +2313,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:49.101143+00:00"
+          "timestamp": "2026-12-22T09:39:35.920074+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2454,7 +2337,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:49.543483+00:00"
+          "timestamp": "2026-12-22T09:39:36.313230+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -2481,7 +2364,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:49.768844+00:00"
+          "timestamp": "2026-12-22T09:39:36.538726+00:00"
         }
       ],
       "reference_price": 3390.0
@@ -2498,7 +2381,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521939+00:00",
+      "timestamp": "2026-12-22T09:44:45.679504+00:00",
       "name": "Kao Corporation",
       "name_jp": "\u82b1\u738b",
       "details": [
@@ -2520,7 +2403,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:29.534208+00:00"
+          "timestamp": "2026-12-22T09:37:15.712682+00:00"
         }
       ],
       "reference_price": 4098.0
@@ -2540,7 +2423,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522008+00:00",
+      "timestamp": "2026-12-22T09:44:45.679574+00:00",
       "name": "IHI Corporation",
       "name_jp": "IHI\uff08\u77f3\u5ddd\u5cf6\u64ad\u78e8\u91cd\u5de5\u696d\uff09",
       "details": [
@@ -2557,7 +2440,7 @@
             }
           ],
           "price": {
-            "open": 2772.0,
+            "open": 2772.5,
             "close": 2765.0,
             "change": 80.5,
             "change_pct": 3.0,
@@ -2570,7 +2453,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:32.379656+00:00"
+          "timestamp": "2026-12-22T09:38:18.587138+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -2601,7 +2484,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:32.381649+00:00"
+          "timestamp": "2026-12-22T09:38:18.588943+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2625,7 +2508,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:34.039801+00:00"
+          "timestamp": "2026-12-22T09:38:20.225972+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -2645,7 +2528,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:34.257412+00:00"
+          "timestamp": "2026-12-22T09:38:20.454845+00:00"
         }
       ],
       "reference_price": 2757.5
@@ -2663,7 +2546,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522098+00:00",
+      "timestamp": "2026-12-22T09:44:45.679668+00:00",
       "name": "Nexon",
       "name_jp": "\u30cd\u30af\u30bd\u30f3",
       "details": [
@@ -2696,7 +2579,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:38.492191+00:00"
+          "timestamp": "2026-12-22T09:39:25.367049+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2720,7 +2603,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:40.192977+00:00"
+          "timestamp": "2026-12-22T09:39:27.170937+00:00"
         }
       ],
       "reference_price": 3406.0
@@ -2737,7 +2620,7 @@
         "dd_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522076+00:00",
+      "timestamp": "2026-12-22T09:44:45.679645+00:00",
       "name": "IPS",
       "name_jp": "\u30a2\u30a4\u30fb\u30d4\u30fc\u30fb\u30a8\u30b9",
       "details": [
@@ -2748,7 +2631,7 @@
           "signals": [
             {
               "type": "potential_undervalued",
-              "pe_ratio": 8.191511,
+              "pe_ratio": 8.970564,
               "confidence": 0.7
             },
             {
@@ -2770,7 +2653,7 @@
           "indicators": null,
           "fundamentals": {
             "market_cap": 39641825280.0,
-            "pe_ratio": 8.191511,
+            "pe_ratio": 8.970564,
             "float_shares": 6923089.0,
             "sector": "Communication Services",
             "industry": "Telecom Services",
@@ -2778,7 +2661,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:24.101215+00:00"
+          "timestamp": "2026-12-22T09:39:10.939707+00:00"
         }
       ],
       "reference_price": 2758.0
@@ -2795,7 +2678,7 @@
         "dd_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522089+00:00",
+      "timestamp": "2026-12-22T09:44:45.679658+00:00",
       "name": "DeNA",
       "name_jp": "\u30c7\u30a3\u30fc\u30fb\u30a8\u30cc\u30fb\u30a8\u30fc",
       "details": [
@@ -2822,7 +2705,7 @@
             "change_pct": 0.6,
             "high": 2608.5,
             "low": 2572.0,
-            "volume": 787900,
+            "volume": 396100,
             "previous_close": 2591.0
           },
           "indicators": null,
@@ -2836,7 +2719,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:33.475087+00:00"
+          "timestamp": "2026-12-22T09:39:20.363426+00:00"
         }
       ],
       "reference_price": 2609.0
@@ -2854,7 +2737,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522085+00:00",
+      "timestamp": "2026-12-22T09:44:45.679654+00:00",
       "name": "GMO Internet Group",
       "name_jp": "GMO\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30b0\u30eb\u30fc\u30d7",
       "details": [
@@ -2882,7 +2765,7 @@
           "indicators": null,
           "fundamentals": {
             "market_cap": 305146036224.0,
-            "pe_ratio": 15.437987,
+            "pe_ratio": 15.744879,
             "float_shares": 48048240.0,
             "sector": "Communication Services",
             "industry": "Telecom Services",
@@ -2890,7 +2773,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:30.406710+00:00"
+          "timestamp": "2026-12-22T09:39:17.201050+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -2910,7 +2793,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:31.040282+00:00"
+          "timestamp": "2026-12-22T09:39:17.830565+00:00"
         }
       ],
       "reference_price": 3382.0
@@ -2929,7 +2812,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522189+00:00",
+      "timestamp": "2026-12-22T09:44:45.679752+00:00",
       "name": "Airbnb",
       "details": [
         {
@@ -2961,7 +2844,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:41.068841+00:00"
+          "timestamp": "2026-12-22T09:40:29.217872+00:00"
         },
         {
           "agent": "sector_agent",
@@ -2985,7 +2868,7 @@
             "benchmark_return_1mo_pct": 0.75
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:42.266341+00:00"
+          "timestamp": "2026-12-22T09:40:30.596884+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3011,7 +2894,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:42.357975+00:00"
+          "timestamp": "2026-12-22T09:40:30.686591+00:00"
         }
       ],
       "reference_price": 185.17999267578125
@@ -3036,7 +2919,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522245+00:00",
+      "timestamp": "2026-12-22T09:44:45.679810+00:00",
       "name": "Celsius Holdings",
       "details": [
         {
@@ -3065,7 +2948,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:16.678680+00:00"
+          "timestamp": "2026-12-22T09:41:04.834555+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -3100,7 +2983,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:16.680662+00:00"
+          "timestamp": "2026-12-22T09:41:04.836330+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -3126,7 +3009,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:17.604480+00:00"
+          "timestamp": "2026-12-22T09:41:05.807312+00:00"
         },
         {
           "agent": "sector_agent",
@@ -3150,7 +3033,7 @@
             "benchmark_return_1mo_pct": -2.48
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:18.520679+00:00"
+          "timestamp": "2026-12-22T09:41:06.694903+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3183,7 +3066,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:18.611680+00:00"
+          "timestamp": "2026-12-22T09:41:06.773148+00:00"
         }
       ],
       "reference_price": 34.060001373291016
@@ -3198,7 +3081,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521828+00:00",
+      "timestamp": "2026-12-22T09:44:45.679393+00:00",
       "name": "Mitsui & Co.",
       "name_jp": "\u4e09\u4e95\u7269\u7523",
       "details": [
@@ -3227,7 +3110,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:07.813008+00:00"
+          "timestamp": "2026-12-22T09:35:55.230585+00:00"
         }
       ],
       "reference_price": 4775.0
@@ -3245,7 +3128,7 @@
         "momentum_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521899+00:00",
+      "timestamp": "2026-12-22T09:44:45.679462+00:00",
       "name": "Central Japan Railway",
       "name_jp": "\u6771\u6d77\u65c5\u5ba2\u9244\u9053",
       "details": [
@@ -3278,7 +3161,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:51.373259+00:00"
+          "timestamp": "2026-12-22T09:36:38.479620+00:00"
         },
         {
           "agent": "dd_agent",
@@ -3312,7 +3195,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:52.555384+00:00"
+          "timestamp": "2026-12-22T09:36:39.748662+00:00"
         }
       ],
       "reference_price": 4483.0
@@ -3331,7 +3214,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522117+00:00",
+      "timestamp": "2026-12-22T09:44:45.679685+00:00",
       "name": "ispace",
       "name_jp": "\u30a2\u30a4\u30b9\u30da\u30fc\u30b9",
       "details": [
@@ -3361,7 +3244,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:54.104372+00:00"
+          "timestamp": "2026-12-22T09:39:40.780402+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -3393,7 +3276,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:54.106429+00:00"
+          "timestamp": "2026-12-22T09:39:40.782162+00:00"
         },
         {
           "agent": "sector_agent",
@@ -3417,7 +3300,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:55.568236+00:00"
+          "timestamp": "2026-12-22T09:39:42.406404+00:00"
         }
       ],
       "reference_price": 347.0
@@ -3438,7 +3321,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521789+00:00",
+      "timestamp": "2026-12-22T09:44:45.679350+00:00",
       "name": "Tokyo Electron",
       "name_jp": "\u6771\u4eac\u30a8\u30ec\u30af\u30c8\u30ed\u30f3",
       "details": [
@@ -3468,7 +3351,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:34.437067+00:00"
+          "timestamp": "2026-12-22T09:35:20.972848+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -3499,7 +3382,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:34.439040+00:00"
+          "timestamp": "2026-12-22T09:35:20.974630+00:00"
         },
         {
           "agent": "sector_agent",
@@ -3523,7 +3406,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:35.914064+00:00"
+          "timestamp": "2026-12-22T09:35:22.638336+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3550,7 +3433,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:36.135681+00:00"
+          "timestamp": "2026-12-22T09:35:22.864382+00:00"
         }
       ],
       "reference_price": 8270.0
@@ -3566,7 +3449,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521872+00:00",
+      "timestamp": "2026-12-22T09:44:45.679425+00:00",
       "name": "Nippon Steel",
       "name_jp": "\u65e5\u672c\u88fd\u9244",
       "details": [
@@ -3599,7 +3482,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:28.586746+00:00"
+          "timestamp": "2026-12-22T09:36:15.957609+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3619,7 +3502,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:30.507682+00:00"
+          "timestamp": "2026-12-22T09:36:17.905229+00:00"
         }
       ],
       "reference_price": 695.0
@@ -3641,7 +3524,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521949+00:00",
+      "timestamp": "2026-12-22T09:44:45.679516+00:00",
       "name": "SoftBank Corp",
       "name_jp": "\u30bd\u30d5\u30c8\u30d0\u30f3\u30af",
       "details": [
@@ -3665,7 +3548,7 @@
             "close": 251.39999389648438,
             "change": 2.1999969482421875,
             "change_pct": 0.88,
-            "high": 252.3000030517578,
+            "high": 252.39999389648438,
             "low": 249.5,
             "volume": 81631000,
             "previous_close": 249.1999969482422
@@ -3679,7 +3562,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:37.530616+00:00"
+          "timestamp": "2026-12-22T09:37:23.945644+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -3698,7 +3581,7 @@
             "close": 251.39999389648438,
             "change": 2.1999969482421875,
             "change_pct": 0.88,
-            "high": 252.3000030517578,
+            "high": 252.39999389648438,
             "low": 249.5,
             "volume": 81631000,
             "previous_close": 249.1999969482422
@@ -3707,7 +3590,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:38.868647+00:00"
+          "timestamp": "2026-12-22T09:37:25.155290+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3727,7 +3610,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:39.511189+00:00"
+          "timestamp": "2026-12-22T09:37:25.821989+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -3777,7 +3660,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.514190+00:00"
+          "timestamp": "2026-12-22T09:44:45.654923+00:00"
         }
       ],
       "reference_price": 251.39999389648438
@@ -3797,7 +3680,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521794+00:00",
+      "timestamp": "2026-12-22T09:44:45.679356+00:00",
       "name": "Murata Manufacturing",
       "name_jp": "\u6751\u7530\u88fd\u4f5c\u6240",
       "details": [
@@ -3827,7 +3710,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:37.599523+00:00"
+          "timestamp": "2026-12-22T09:35:24.162400+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3854,7 +3737,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:39.415508+00:00"
+          "timestamp": "2026-12-22T09:35:26.075237+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -3904,7 +3787,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.510599+00:00"
+          "timestamp": "2026-12-22T09:44:45.652170+00:00"
         }
       ],
       "reference_price": 5476.0
@@ -3920,7 +3803,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521918+00:00",
+      "timestamp": "2026-12-22T09:44:45.679482+00:00",
       "name": "Sumitomo Corporation",
       "name_jp": "\u4f4f\u53cb\u5546\u4e8b",
       "details": [
@@ -3946,7 +3829,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:06.531111+00:00"
+          "timestamp": "2026-12-22T09:36:53.076148+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -3973,7 +3856,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:06.787472+00:00"
+          "timestamp": "2026-12-22T09:36:53.304108+00:00"
         }
       ],
       "reference_price": 1671.5
@@ -3990,7 +3873,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522094+00:00",
+      "timestamp": "2026-12-22T09:44:45.679663+00:00",
       "name": "Mixi",
       "name_jp": "\u30df\u30af\u30b7\u30a3",
       "details": [
@@ -4023,7 +3906,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:35.432981+00:00"
+          "timestamp": "2026-12-22T09:39:22.257378+00:00"
         },
         {
           "agent": "dd_agent",
@@ -4057,7 +3940,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:36.569707+00:00"
+          "timestamp": "2026-12-22T09:39:23.470633+00:00"
         },
         {
           "agent": "sector_agent",
@@ -4081,7 +3964,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:36.981490+00:00"
+          "timestamp": "2026-12-22T09:39:23.873624+00:00"
         }
       ],
       "reference_price": 4195.0
@@ -4098,7 +3981,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521913+00:00",
+      "timestamp": "2026-12-22T09:44:45.679477+00:00",
       "name": "Chugai Pharmaceutical",
       "name_jp": "\u4e2d\u5916\u88fd\u85ac",
       "details": [
@@ -4128,7 +4011,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:01.388683+00:00"
+          "timestamp": "2026-12-22T09:36:48.111260+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -4159,7 +4042,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:01.390719+00:00"
+          "timestamp": "2026-12-22T09:36:48.113044+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -4179,7 +4062,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:03.381672+00:00"
+          "timestamp": "2026-12-22T09:36:50.119097+00:00"
         }
       ],
       "reference_price": 7322.0
@@ -4203,7 +4086,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521994+00:00",
+      "timestamp": "2026-12-22T09:44:45.679561+00:00",
       "name": "Renesas Electronics",
       "name_jp": "\u30eb\u30cd\u30b5\u30b9 \u30a8\u30ec\u30af\u30c8\u30ed\u30cb\u30af\u30b9",
       "details": [
@@ -4233,7 +4116,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:22.907214+00:00"
+          "timestamp": "2026-12-22T09:38:08.745103+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -4268,7 +4151,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:22.909210+00:00"
+          "timestamp": "2026-12-22T09:38:08.747279+00:00"
         },
         {
           "agent": "dd_agent",
@@ -4302,7 +4185,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:24.129294+00:00"
+          "timestamp": "2026-12-22T09:38:10.132355+00:00"
         },
         {
           "agent": "sector_agent",
@@ -4326,7 +4209,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:24.573985+00:00"
+          "timestamp": "2026-12-22T09:38:10.533991+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -4353,7 +4236,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:24.817494+00:00"
+          "timestamp": "2026-12-22T09:38:10.794974+00:00"
         }
       ],
       "reference_price": 2505.0
@@ -4373,7 +4256,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522143+00:00",
+      "timestamp": "2026-12-22T09:44:45.679710+00:00",
       "name": "Advanced Micro Devices",
       "details": [
         {
@@ -4408,7 +4291,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:15.721440+00:00"
+          "timestamp": "2026-12-22T09:40:03.277347+00:00"
         },
         {
           "agent": "sector_agent",
@@ -4432,7 +4315,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:16.122000+00:00"
+          "timestamp": "2026-12-22T09:40:03.664660+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -4465,7 +4348,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:16.212076+00:00"
+          "timestamp": "2026-12-22T09:40:03.757270+00:00"
         }
       ],
       "reference_price": 504.94000244140625
@@ -4486,7 +4369,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521778+00:00",
+      "timestamp": "2026-12-22T09:44:45.679339+00:00",
       "name": "SoftBank Group",
       "name_jp": "\u30bd\u30d5\u30c8\u30d0\u30f3\u30af\u30b0\u30eb\u30fc\u30d7",
       "details": [
@@ -4520,7 +4403,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:28.092338+00:00"
+          "timestamp": "2026-12-22T09:35:14.638971+00:00"
         },
         {
           "agent": "sector_agent",
@@ -4544,7 +4427,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:29.669313+00:00"
+          "timestamp": "2026-12-22T09:35:16.312171+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -4571,10 +4454,61 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:29.899296+00:00"
+          "timestamp": "2026-12-22T09:35:16.537573+00:00"
         }
       ],
       "reference_price": 4429.0
+    },
+    {
+      "symbol": "VRT",
+      "action": "BUY",
+      "confidence": 0.77,
+      "signal_count": 3,
+      "alerts": [
+        "sentiment_agent"
+      ],
+      "agents": [
+        "sentiment_agent"
+      ],
+      "regime": "neutral",
+      "timestamp": "2026-12-22T09:44:45.679780+00:00",
+      "name": "Vertiv Holdings",
+      "details": [
+        {
+          "agent": "sentiment_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "analyst_consensus_bullish",
+              "recommendation_mean": 1.44,
+              "recommendation_key": "strong_buy",
+              "num_analysts": 30,
+              "confidence": 1.0
+            },
+            {
+              "type": "analyst_downgrade_trend",
+              "upgrades": 0,
+              "downgrades": 1,
+              "confidence": 0.65
+            },
+            {
+              "type": "price_target_upside",
+              "target_mean": 306.89,
+              "current_price": 195.08,
+              "upside_pct": 57.3,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:47.130582+00:00"
+        }
+      ],
+      "reference_price": 195.0800018310547
     },
     {
       "symbol": "DDOG",
@@ -4591,7 +4525,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522220+00:00",
+      "timestamp": "2026-12-22T09:44:45.679784+00:00",
       "name": "Datadog",
       "details": [
         {
@@ -4626,7 +4560,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:01.208734+00:00"
+          "timestamp": "2026-12-22T09:40:49.308836+00:00"
         },
         {
           "agent": "sector_agent",
@@ -4650,7 +4584,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:01.612043+00:00"
+          "timestamp": "2026-12-22T09:40:49.701203+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -4677,7 +4611,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:01.698936+00:00"
+          "timestamp": "2026-12-22T09:40:49.781038+00:00"
         }
       ],
       "reference_price": 204.13999938964844
@@ -4698,7 +4632,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521766+00:00",
+      "timestamp": "2026-12-22T09:44:45.679326+00:00",
       "name": "Sony Group",
       "name_jp": "\u30bd\u30cb\u30fc\u30b0\u30eb\u30fc\u30d7",
       "details": [
@@ -4731,7 +4665,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:21.906739+00:00"
+          "timestamp": "2026-12-22T09:35:08.259299+00:00"
         },
         {
           "agent": "sector_agent",
@@ -4755,7 +4689,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:23.418171+00:00"
+          "timestamp": "2026-12-22T09:35:09.897411+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -4775,7 +4709,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:23.646806+00:00"
+          "timestamp": "2026-12-22T09:35:10.122523+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -4825,7 +4759,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.510196+00:00"
+          "timestamp": "2026-12-22T09:44:45.651837+00:00"
         }
       ],
       "reference_price": 4258.0
@@ -4854,7 +4788,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521967+00:00",
+      "timestamp": "2026-12-22T09:44:45.679536+00:00",
       "name": "Fujifilm Holdings",
       "name_jp": "\u5bcc\u58eb\u30d5\u30a4\u30eb\u30e0\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -4884,7 +4818,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:00.541252+00:00"
+          "timestamp": "2026-12-22T09:37:46.663404+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -4929,7 +4863,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:00.543212+00:00"
+          "timestamp": "2026-12-22T09:37:46.665168+00:00"
         },
         {
           "agent": "dd_agent",
@@ -4963,7 +4897,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:01.744124+00:00"
+          "timestamp": "2026-12-22T09:37:47.879308+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -4991,7 +4925,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:01.745885+00:00"
+          "timestamp": "2026-12-22T09:37:47.880977+00:00"
         },
         {
           "agent": "sector_agent",
@@ -5015,7 +4949,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:02.168659+00:00"
+          "timestamp": "2026-12-22T09:37:48.288088+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -5035,7 +4969,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:02.425203+00:00"
+          "timestamp": "2026-12-22T09:37:48.513986+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -5085,7 +5019,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.515022+00:00"
+          "timestamp": "2026-12-22T09:44:45.655530+00:00"
         }
       ],
       "reference_price": 4223.0
@@ -5105,7 +5039,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521810+00:00",
+      "timestamp": "2026-12-22T09:44:45.679374+00:00",
       "name": "Mitsubishi UFJ Financial Group",
       "name_jp": "\u4e09\u83f1UFJ\u30d5\u30a3\u30ca\u30f3\u30b7\u30e3\u30eb\u30fb\u30b0\u30eb\u30fc\u30d7",
       "details": [
@@ -5138,7 +5072,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:43.766371+00:00"
+          "timestamp": "2026-12-22T09:35:30.503724+00:00"
         },
         {
           "agent": "sector_agent",
@@ -5162,7 +5096,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:45.291656+00:00"
+          "timestamp": "2026-12-22T09:35:32.223174+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -5189,7 +5123,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:45.623694+00:00"
+          "timestamp": "2026-12-22T09:35:32.450202+00:00"
         }
       ],
       "reference_price": 3042.0
@@ -5213,7 +5147,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521844+00:00",
+      "timestamp": "2026-12-22T09:44:45.679409+00:00",
       "name": "Honda Motor",
       "name_jp": "\u672c\u7530\u6280\u7814\u5de5\u696d",
       "details": [
@@ -5243,7 +5177,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:18.671467+00:00"
+          "timestamp": "2026-12-22T09:36:06.136283+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -5283,7 +5217,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:18.673444+00:00"
+          "timestamp": "2026-12-22T09:36:06.138037+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -5311,7 +5245,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:19.952300+00:00"
+          "timestamp": "2026-12-22T09:36:07.526251+00:00"
         },
         {
           "agent": "sector_agent",
@@ -5335,7 +5269,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:20.368769+00:00"
+          "timestamp": "2026-12-22T09:36:07.928804+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -5385,7 +5319,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.511517+00:00"
+          "timestamp": "2026-12-22T09:44:45.652926+00:00"
         }
       ],
       "reference_price": 1933.5
@@ -5406,7 +5340,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522015+00:00",
+      "timestamp": "2026-12-22T09:44:45.679583+00:00",
       "name": "Recruit Holdings",
       "name_jp": "\u30ea\u30af\u30eb\u30fc\u30c8\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -5436,7 +5370,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:38.828225+00:00"
+          "timestamp": "2026-12-22T09:38:24.894530+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -5467,7 +5401,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:38.830213+00:00"
+          "timestamp": "2026-12-22T09:38:24.896356+00:00"
         },
         {
           "agent": "sector_agent",
@@ -5491,7 +5425,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:40.684218+00:00"
+          "timestamp": "2026-12-22T09:38:26.540925+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -5518,10 +5452,148 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:40.935912+00:00"
+          "timestamp": "2026-12-22T09:38:26.768600+00:00"
         }
       ],
       "reference_price": 16300.0
+    },
+    {
+      "symbol": "UBER",
+      "action": "WATCH",
+      "confidence": 0.75,
+      "signal_count": 7,
+      "alerts": [
+        "momentum_agent",
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "agents": [
+        "momentum_agent",
+        "news_scanner",
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "regime": "neutral",
+      "timestamp": "2026-12-22T09:44:45.679748+00:00",
+      "name": "Uber Technologies",
+      "details": [
+        {
+          "agent": "momentum_agent",
+          "confidence": 0.8,
+          "alert": true,
+          "signals": [
+            {
+              "type": "rsi_oversold",
+              "value": 25.91,
+              "confidence": 0.8
+            },
+            {
+              "type": "below_sma",
+              "confidence": 0.6
+            }
+          ],
+          "price": {
+            "open": 60.41999816894531,
+            "close": 60.41999816894531,
+            "change": 0.589996337890625,
+            "change_pct": 0.99,
+            "high": 60.87200164794922,
+            "low": 59.83000183105469,
+            "volume": 21935400,
+            "previous_close": 59.83000183105469
+          },
+          "indicators": {
+            "rsi": 25.91,
+            "macd_signal": null,
+            "sma20": 62.68,
+            "sma50": 66.11
+          },
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:26.605439+00:00"
+        },
+        {
+          "agent": "news_scanner",
+          "confidence": 0.2,
+          "alert": false,
+          "signals": [
+            {
+              "type": "news_sentiment",
+              "direction": "positive",
+              "avg_sentiment": 0.1,
+              "confidence": 0.2,
+              "keywords": [
+                "partnership"
+              ]
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:26.896648+00:00"
+        },
+        {
+          "agent": "sector_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "relative_strength_bearish",
+              "vs": "Technology",
+              "relative_strength_pct": -9.68,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": {
+            "symbol": "XLK",
+            "label": "Technology",
+            "stock_return_1mo_pct": -5.7,
+            "benchmark_return_1mo_pct": 3.98
+          },
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:27.925505+00:00"
+        },
+        {
+          "agent": "sentiment_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "analyst_consensus_bullish",
+              "recommendation_mean": 1.67,
+              "recommendation_key": "buy",
+              "num_analysts": 46,
+              "confidence": 0.8333299999999999
+            },
+            {
+              "type": "analyst_downgrade_trend",
+              "upgrades": 0,
+              "downgrades": 1,
+              "confidence": 0.65
+            },
+            {
+              "type": "price_target_upside",
+              "target_mean": 94.92,
+              "current_price": 60.42,
+              "upside_pct": 57.1,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:28.006574+00:00"
+        }
+      ],
+      "reference_price": 60.41999816894531
     },
     {
       "symbol": "CRWD",
@@ -5538,7 +5610,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522197+00:00",
+      "timestamp": "2026-12-22T09:44:45.679761+00:00",
       "name": "CrowdStrike",
       "details": [
         {
@@ -5554,12 +5626,12 @@
           ],
           "price": {
             "open": 259.5,
-            "close": 256.1300048828125,
-            "change": 0.9900054931640625,
-            "change_pct": 0.39,
+            "close": 256.1000061035156,
+            "change": 0.9600067138671875,
+            "change_pct": 0.38,
             "high": 260.42999267578125,
             "low": 250.25,
-            "volume": 8618495,
+            "volume": 8616343,
             "previous_close": 255.13999938964844
           },
           "indicators": null,
@@ -5573,7 +5645,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:47.114775+00:00"
+          "timestamp": "2026-12-22T09:40:35.422255+00:00"
         },
         {
           "agent": "sector_agent",
@@ -5597,7 +5669,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:47.517322+00:00"
+          "timestamp": "2026-12-22T09:40:35.807803+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -5623,7 +5695,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:47.638582+00:00"
+          "timestamp": "2026-12-22T09:40:35.933892+00:00"
         }
       ],
       "reference_price": 256.1199951171875
@@ -5648,7 +5720,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521754+00:00",
+      "timestamp": "2026-12-22T09:44:45.679304+00:00",
       "name": "Toyota Motor",
       "name_jp": "\u30c8\u30e8\u30bf\u81ea\u52d5\u8eca",
       "details": [
@@ -5678,7 +5750,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:18.277206+00:00"
+          "timestamp": "2026-12-22T09:35:04.555252+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -5714,7 +5786,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:18.279407+00:00"
+          "timestamp": "2026-12-22T09:35:04.557245+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -5742,7 +5814,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:19.430257+00:00"
+          "timestamp": "2026-12-22T09:35:05.833214+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -5762,7 +5834,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:20.581991+00:00"
+          "timestamp": "2026-12-22T09:35:06.925069+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -5812,7 +5884,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.509929+00:00"
+          "timestamp": "2026-12-22T09:44:45.651596+00:00"
         }
       ],
       "reference_price": 3573.0
@@ -5834,7 +5906,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521854+00:00",
+      "timestamp": "2026-12-22T09:44:45.679420+00:00",
       "name": "Sumitomo Mitsui Financial Group",
       "name_jp": "\u4e09\u4e95\u4f4f\u53cb\u30d5\u30a3\u30ca\u30f3\u30b7\u30e3\u30eb\u30b0\u30eb\u30fc\u30d7",
       "details": [
@@ -5867,7 +5939,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:25.363620+00:00"
+          "timestamp": "2026-12-22T09:36:12.750018+00:00"
         },
         {
           "agent": "sector_agent",
@@ -5891,7 +5963,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:26.903344+00:00"
+          "timestamp": "2026-12-22T09:36:14.389332+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -5918,7 +5990,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:27.189369+00:00"
+          "timestamp": "2026-12-22T09:36:14.617221+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -5968,7 +6040,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.512001+00:00"
+          "timestamp": "2026-12-22T09:44:45.653264+00:00"
         }
       ],
       "reference_price": 2971.5
@@ -5989,7 +6061,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522250+00:00",
+      "timestamp": "2026-12-22T09:44:45.679814+00:00",
       "name": "Arm Holdings",
       "details": [
         {
@@ -6024,7 +6096,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:20.792607+00:00"
+          "timestamp": "2026-12-22T09:41:08.986279+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -6052,7 +6124,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:20.794428+00:00"
+          "timestamp": "2026-12-22T09:41:08.987974+00:00"
         },
         {
           "agent": "sector_agent",
@@ -6076,7 +6148,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:21.189494+00:00"
+          "timestamp": "2026-12-22T09:41:09.375430+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -6103,7 +6175,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:21.282479+00:00"
+          "timestamp": "2026-12-22T09:41:09.454200+00:00"
         }
       ],
       "reference_price": 197.1999969482422
@@ -6123,7 +6195,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521962+00:00",
+      "timestamp": "2026-12-22T09:44:45.679530+00:00",
       "name": "Terumo",
       "name_jp": "\u30c6\u30eb\u30e2",
       "details": [
@@ -6156,7 +6228,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:54.053250+00:00"
+          "timestamp": "2026-12-22T09:37:40.224870+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -6176,7 +6248,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:55.977831+00:00"
+          "timestamp": "2026-12-22T09:37:42.180712+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -6226,7 +6298,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.514743+00:00"
+          "timestamp": "2026-12-22T09:44:45.655324+00:00"
         }
       ],
       "reference_price": 2639.0
@@ -6247,7 +6319,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522103+00:00",
+      "timestamp": "2026-12-22T09:44:45.679673+00:00",
       "name": "GungHo Online Entertainment",
       "name_jp": "\u30ac\u30f3\u30db\u30fc\u30fb\u30aa\u30f3\u30e9\u30a4\u30f3\u30fb\u30a8\u30f3\u30bf\u30fc\u30c6\u30a4\u30e1\u30f3\u30c8",
       "details": [
@@ -6285,7 +6357,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:44.808708+00:00"
+          "timestamp": "2026-12-22T09:39:31.709057+00:00"
         },
         {
           "agent": "dd_agent",
@@ -6305,13 +6377,13 @@
             "change_pct": 0.25,
             "high": 2779.0,
             "low": 2746.0,
-            "volume": 144000,
+            "volume": 113000,
             "previous_close": 2770.0
           },
           "indicators": null,
           "fundamentals": {
             "market_cap": 145527570432.0,
-            "pe_ratio": 49.964043,
+            "pe_ratio": 49.316772,
             "float_shares": 31775403.0,
             "sector": "Communication Services",
             "industry": "Electronic Gaming & Multimedia",
@@ -6319,7 +6391,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:46.040412+00:00"
+          "timestamp": "2026-12-22T09:39:32.828654+00:00"
         },
         {
           "agent": "sector_agent",
@@ -6343,7 +6415,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:46.448060+00:00"
+          "timestamp": "2026-12-22T09:39:33.226499+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -6393,10 +6465,87 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.518029+00:00"
+          "timestamp": "2026-12-22T09:44:45.657810+00:00"
         }
       ],
       "reference_price": 2779.0
+    },
+    {
+      "symbol": "NVDA",
+      "action": "BUY",
+      "confidence": 0.73,
+      "signal_count": 4,
+      "alerts": [
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "agents": [
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "regime": "neutral",
+      "timestamp": "2026-12-22T09:44:45.679706+00:00",
+      "name": "NVIDIA",
+      "details": [
+        {
+          "agent": "sector_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "relative_strength_bearish",
+              "vs": "Technology",
+              "relative_strength_pct": -18.15,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": {
+            "symbol": "XLK",
+            "label": "Technology",
+            "stock_return_1mo_pct": -14.17,
+            "benchmark_return_1mo_pct": 3.98
+          },
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:01.066832+00:00"
+        },
+        {
+          "agent": "sentiment_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "analyst_consensus_bullish",
+              "recommendation_mean": 1.66,
+              "recommendation_key": "buy",
+              "num_analysts": 58,
+              "confidence": 0.83846
+            },
+            {
+              "type": "analyst_upgrade_trend",
+              "upgrades": 1,
+              "downgrades": 0,
+              "confidence": 0.65
+            },
+            {
+              "type": "price_target_upside",
+              "target_mean": 231.21,
+              "current_price": 141.44,
+              "upside_pct": 63.5,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:01.186594+00:00"
+        }
+      ],
+      "reference_price": 141.44000244140625
     },
     {
       "symbol": "2802.T",
@@ -6414,7 +6563,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522042+00:00",
+      "timestamp": "2026-12-22T09:44:45.679610+00:00",
       "name": "Ajinomoto",
       "name_jp": "\u5473\u306e\u7d20",
       "details": [
@@ -6442,7 +6591,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:59.249218+00:00"
+          "timestamp": "2026-12-22T09:38:45.420059+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -6469,7 +6618,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:59.899344+00:00"
+          "timestamp": "2026-12-22T09:38:46.055288+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -6519,7 +6668,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.516751+00:00"
+          "timestamp": "2026-12-22T09:44:45.656848+00:00"
         }
       ],
       "reference_price": 4287.0
@@ -6538,7 +6687,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522180+00:00",
+      "timestamp": "2026-12-22T09:44:45.679743+00:00",
       "name": "Intuit",
       "details": [
         {
@@ -6565,7 +6714,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:36.762968+00:00"
+          "timestamp": "2026-12-22T09:40:24.909844+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -6585,7 +6734,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:37.262769+00:00"
+          "timestamp": "2026-12-22T09:40:25.398790+00:00"
         }
       ],
       "reference_price": 276.4700012207031
@@ -6604,7 +6753,7 @@
         "pattern_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522033+00:00",
+      "timestamp": "2026-12-22T09:44:45.679601+00:00",
       "name": "Nitto Denko",
       "name_jp": "\u65e5\u6771\u96fb\u5de5",
       "details": [
@@ -6632,7 +6781,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:52.881342+00:00"
+          "timestamp": "2026-12-22T09:38:39.038818+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -6682,7 +6831,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.516331+00:00"
+          "timestamp": "2026-12-22T09:44:45.656534+00:00"
         }
       ],
       "reference_price": 3612.0
@@ -6707,7 +6856,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522176+00:00",
+      "timestamp": "2026-12-22T09:44:45.679739+00:00",
       "name": "ServiceNow",
       "details": [
         {
@@ -6744,7 +6893,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:33.375179+00:00"
+          "timestamp": "2026-12-22T09:40:21.267315+00:00"
         },
         {
           "agent": "news_scanner",
@@ -6766,7 +6915,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:33.578948+00:00"
+          "timestamp": "2026-12-22T09:40:21.560658+00:00"
         },
         {
           "agent": "dd_agent",
@@ -6800,7 +6949,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:34.188411+00:00"
+          "timestamp": "2026-12-22T09:40:22.196636+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -6826,7 +6975,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:34.190241+00:00"
+          "timestamp": "2026-12-22T09:40:22.198298+00:00"
         },
         {
           "agent": "sector_agent",
@@ -6850,7 +6999,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:34.587075+00:00"
+          "timestamp": "2026-12-22T09:40:22.585797+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -6877,7 +7026,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:34.700986+00:00"
+          "timestamp": "2026-12-22T09:40:22.701230+00:00"
         }
       ],
       "reference_price": 78.58999633789062
@@ -6898,7 +7047,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521804+00:00",
+      "timestamp": "2026-12-22T09:44:45.679366+00:00",
       "name": "Hitachi",
       "name_jp": "\u65e5\u7acb\u88fd\u4f5c\u6240",
       "details": [
@@ -6931,7 +7080,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:40.756987+00:00"
+          "timestamp": "2026-12-22T09:35:27.355977+00:00"
         },
         {
           "agent": "sector_agent",
@@ -6955,7 +7104,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:42.212357+00:00"
+          "timestamp": "2026-12-22T09:35:28.994607+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -6975,7 +7124,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:42.433992+00:00"
+          "timestamp": "2026-12-22T09:35:29.226127+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -7025,7 +7174,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.510880+00:00"
+          "timestamp": "2026-12-22T09:44:45.652390+00:00"
         }
       ],
       "reference_price": 5896.0
@@ -7047,7 +7196,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521908+00:00",
+      "timestamp": "2026-12-22T09:44:45.679472+00:00",
       "name": "Daiichi Sankyo",
       "name_jp": "\u7b2c\u4e00\u4e09\u5171",
       "details": [
@@ -7077,7 +7226,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:58.009264+00:00"
+          "timestamp": "2026-12-22T09:36:44.862968+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -7108,7 +7257,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:58.011229+00:00"
+          "timestamp": "2026-12-22T09:36:44.865463+00:00"
         },
         {
           "agent": "sector_agent",
@@ -7132,7 +7281,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:59.693776+00:00"
+          "timestamp": "2026-12-22T09:36:46.545042+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -7159,7 +7308,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:59.919820+00:00"
+          "timestamp": "2026-12-22T09:36:46.825345+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -7209,119 +7358,10 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.512977+00:00"
+          "timestamp": "2026-12-22T09:44:45.654003+00:00"
         }
       ],
       "reference_price": 2998.0
-    },
-    {
-      "symbol": "TSLA",
-      "action": "BUY",
-      "confidence": 0.69,
-      "signal_count": 4,
-      "alerts": [
-        "momentum_agent",
-        "sentiment_agent"
-      ],
-      "agents": [
-        "dd_agent",
-        "momentum_agent",
-        "sentiment_agent"
-      ],
-      "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522134+00:00",
-      "name": "Tesla",
-      "details": [
-        {
-          "agent": "momentum_agent",
-          "confidence": 0.7,
-          "alert": true,
-          "signals": [
-            {
-              "type": "macd_bullish",
-              "confidence": 0.7
-            },
-            {
-              "type": "above_sma",
-              "confidence": 0.6
-            }
-          ],
-          "price": {
-            "open": 391.5400085449219,
-            "close": 391.5400085449219,
-            "change": -1.78997802734375,
-            "change_pct": -0.46,
-            "high": 406.20001220703125,
-            "low": 391.30999755859375,
-            "volume": 27044200,
-            "previous_close": 393.3299865722656
-          },
-          "indicators": {
-            "rsi": 37.31,
-            "macd_signal": "bullish",
-            "sma20": 384.03,
-            "sma50": 381.78
-          },
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:09.241411+00:00"
-        },
-        {
-          "agent": "dd_agent",
-          "confidence": 0.5,
-          "alert": false,
-          "signals": [
-            {
-              "type": "potentially_overvalued",
-              "pe_ratio": 412.14737,
-              "confidence": 0.5
-            }
-          ],
-          "price": {
-            "open": 402.0000915527344,
-            "close": 391.3999938964844,
-            "change": -1.92999267578125,
-            "change_pct": -0.49,
-            "high": 406.20001220703125,
-            "low": 391.30999755859375,
-            "volume": 23669019,
-            "previous_close": 393.3299865722656
-          },
-          "indicators": null,
-          "fundamentals": {
-            "market_cap": 1547662917632.0,
-            "pe_ratio": 412.14737,
-            "float_shares": 2822387756.0,
-            "sector": "Consumer Cyclical",
-            "industry": "Auto Manufacturers",
-            "beta": 1.713
-          },
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:10.057182+00:00"
-        },
-        {
-          "agent": "sentiment_agent",
-          "confidence": 0.95,
-          "alert": true,
-          "signals": [
-            {
-              "type": "analyst_upgrade_trend",
-              "upgrades": 3,
-              "downgrades": 0,
-              "confidence": 0.95
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:11.112046+00:00"
-        }
-      ],
-      "reference_price": 391.5400085449219
     },
     {
       "symbol": "8411.T",
@@ -7337,7 +7377,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521877+00:00",
+      "timestamp": "2026-12-22T09:44:45.679430+00:00",
       "name": "Mizuho Financial Group",
       "name_jp": "\u307f\u305a\u307b\u30d5\u30a3\u30ca\u30f3\u30b7\u30e3\u30eb\u30b0\u30eb\u30fc\u30d7",
       "details": [
@@ -7370,7 +7410,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:31.871147+00:00"
+          "timestamp": "2026-12-22T09:36:19.182678+00:00"
         },
         {
           "agent": "sector_agent",
@@ -7394,7 +7434,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:33.546788+00:00"
+          "timestamp": "2026-12-22T09:36:20.834745+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -7421,7 +7461,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:33.771132+00:00"
+          "timestamp": "2026-12-22T09:36:21.056734+00:00"
         }
       ],
       "reference_price": 7556.0
@@ -7430,7 +7470,7 @@
       "symbol": "4478.T",
       "action": "SELL",
       "confidence": 0.68,
-      "signal_count": 6,
+      "signal_count": 7,
       "alerts": [
         "early_detector",
         "sector_agent",
@@ -7444,7 +7484,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522081+00:00",
+      "timestamp": "2026-12-22T09:44:45.679649+00:00",
       "name": "freee",
       "name_jp": "\u30d5\u30ea\u30fc",
       "details": [
@@ -7458,6 +7498,11 @@
               "direction": "down",
               "change_pct": -6.24,
               "confidence": 1.0
+            },
+            {
+              "type": "volume_spike",
+              "volume_ratio": 1.52,
+              "confidence": 0.5051454725671972
             }
           ],
           "price": {
@@ -7467,14 +7512,14 @@
             "change_pct": -6.24,
             "high": 2966.0,
             "low": 2751.0,
-            "volume": 379400,
+            "volume": 693100,
             "previous_close": 2966.0
           },
           "indicators": null,
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:26.143657+00:00"
+          "timestamp": "2026-12-22T09:39:12.791303+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -7505,7 +7550,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:26.145691+00:00"
+          "timestamp": "2026-12-22T09:39:12.793079+00:00"
         },
         {
           "agent": "dd_agent",
@@ -7530,7 +7575,7 @@
             "change_pct": -6.24,
             "high": 2966.0,
             "low": 2751.0,
-            "volume": 379400,
+            "volume": 693100,
             "previous_close": 2966.0
           },
           "indicators": null,
@@ -7544,7 +7589,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:27.253126+00:00"
+          "timestamp": "2026-12-22T09:39:14.049078+00:00"
         },
         {
           "agent": "sector_agent",
@@ -7568,7 +7613,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:27.653479+00:00"
+          "timestamp": "2026-12-22T09:39:14.441166+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -7588,7 +7633,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:27.903106+00:00"
+          "timestamp": "2026-12-22T09:39:14.668593+00:00"
         }
       ],
       "reference_price": 2772.0
@@ -7608,7 +7653,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522237+00:00",
+      "timestamp": "2026-12-22T09:44:45.679802+00:00",
       "name": "Duolingo",
       "details": [
         {
@@ -7640,7 +7685,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:10.813390+00:00"
+          "timestamp": "2026-12-22T09:40:59.149714+00:00"
         },
         {
           "agent": "dd_agent",
@@ -7679,7 +7724,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:11.725711+00:00"
+          "timestamp": "2026-12-22T09:41:00.038308+00:00"
         },
         {
           "agent": "sector_agent",
@@ -7703,7 +7748,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:12.133769+00:00"
+          "timestamp": "2026-12-22T09:41:00.427749+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -7722,7 +7767,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:52:12.224836+00:00"
+          "timestamp": "2026-12-22T09:41:00.508575+00:00"
         }
       ],
       "reference_price": 177.41000366210938
@@ -7740,7 +7785,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521834+00:00",
+      "timestamp": "2026-12-22T09:44:45.679398+00:00",
       "name": "Shin-Etsu Chemical",
       "name_jp": "\u4fe1\u8d8a\u5316\u5b66\u5de5\u696d",
       "details": [
@@ -7773,7 +7818,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:12.459276+00:00"
+          "timestamp": "2026-12-22T09:35:59.675222+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -7800,7 +7845,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:14.312351+00:00"
+          "timestamp": "2026-12-22T09:36:01.614624+00:00"
         }
       ],
       "reference_price": 5540.0
@@ -7818,7 +7863,7 @@
         "momentum_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521894+00:00",
+      "timestamp": "2026-12-22T09:44:45.679457+00:00",
       "name": "East Japan Railway",
       "name_jp": "\u6771\u65e5\u672c\u65c5\u5ba2\u9244\u9053",
       "details": [
@@ -7851,7 +7896,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:48.160557+00:00"
+          "timestamp": "2026-12-22T09:36:35.280296+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -7901,7 +7946,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.512458+00:00"
+          "timestamp": "2026-12-22T09:44:45.653638+00:00"
         }
       ],
       "reference_price": 4058.0
@@ -7919,7 +7964,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521944+00:00",
+      "timestamp": "2026-12-22T09:44:45.679509+00:00",
       "name": "Nomura Holdings",
       "name_jp": "\u91ce\u6751\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -7945,7 +7990,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:35.938027+00:00"
+          "timestamp": "2026-12-22T09:37:22.437582+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -7965,7 +8010,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:36.190797+00:00"
+          "timestamp": "2026-12-22T09:37:22.663946+00:00"
         }
       ],
       "reference_price": 1409.0
@@ -7985,7 +8030,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522050+00:00",
+      "timestamp": "2026-12-22T09:44:45.679618+00:00",
       "name": "Mercari",
       "name_jp": "\u30e1\u30eb\u30ab\u30ea",
       "details": [
@@ -8019,7 +8064,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:04.326654+00:00"
+          "timestamp": "2026-12-22T09:38:50.705154+00:00"
         },
         {
           "agent": "sector_agent",
@@ -8043,7 +8088,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:05.910848+00:00"
+          "timestamp": "2026-12-22T09:38:52.318751+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8070,10 +8115,110 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:06.139508+00:00"
+          "timestamp": "2026-12-22T09:38:52.545315+00:00"
         }
       ],
       "reference_price": 3935.0
+    },
+    {
+      "symbol": "ZS",
+      "action": "BUY",
+      "confidence": 0.67,
+      "signal_count": 4,
+      "alerts": [
+        "momentum_agent",
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "agents": [
+        "momentum_agent",
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "regime": "neutral",
+      "timestamp": "2026-12-22T09:44:45.679789+00:00",
+      "name": "Zscaler",
+      "details": [
+        {
+          "agent": "momentum_agent",
+          "confidence": 0.7,
+          "alert": true,
+          "signals": [
+            {
+              "type": "macd_bullish",
+              "confidence": 0.7
+            },
+            {
+              "type": "above_sma",
+              "confidence": 0.6
+            }
+          ],
+          "price": {
+            "open": 286.19000244140625,
+            "close": 286.19000244140625,
+            "change": 1.739990234375,
+            "change_pct": 0.61,
+            "high": 290.2799987792969,
+            "low": 279.3699951171875,
+            "volume": 1422100,
+            "previous_close": 284.45001220703125
+          },
+          "indicators": {
+            "rsi": 59.22,
+            "macd_signal": "bullish",
+            "sma20": 264.23,
+            "sma50": 236.47
+          },
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:51.034390+00:00"
+        },
+        {
+          "agent": "sector_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "relative_strength_bullish",
+              "vs": "Technology",
+              "relative_strength_pct": 20.86,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": {
+            "symbol": "XLK",
+            "label": "Technology",
+            "stock_return_1mo_pct": 24.84,
+            "benchmark_return_1mo_pct": 3.98
+          },
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:52.415236+00:00"
+        },
+        {
+          "agent": "sentiment_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "analyst_downgrade_trend",
+              "upgrades": 0,
+              "downgrades": 6,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:52.497988+00:00"
+        }
+      ],
+      "reference_price": 286.19000244140625
     },
     {
       "symbol": "6920.T",
@@ -8090,7 +8235,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522024+00:00",
+      "timestamp": "2026-12-22T09:44:45.679592+00:00",
       "name": "Lasertec",
       "name_jp": "\u30ec\u30fc\u30b6\u30fc\u30c6\u30c3\u30af",
       "details": [
@@ -8120,7 +8265,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:45.323824+00:00"
+          "timestamp": "2026-12-22T09:38:31.318149+00:00"
         },
         {
           "agent": "dd_agent",
@@ -8154,7 +8299,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:46.482044+00:00"
+          "timestamp": "2026-12-22T09:38:32.601827+00:00"
         },
         {
           "agent": "sector_agent",
@@ -8178,7 +8323,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:46.895605+00:00"
+          "timestamp": "2026-12-22T09:38:33.009509+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8198,125 +8343,10 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:47.116620+00:00"
+          "timestamp": "2026-12-22T09:38:33.267128+00:00"
         }
       ],
       "reference_price": 39250.0
-    },
-    {
-      "symbol": "CRM",
-      "action": "BUY",
-      "confidence": 0.66,
-      "signal_count": 6,
-      "alerts": [
-        "momentum_agent",
-        "sector_agent",
-        "sentiment_agent"
-      ],
-      "agents": [
-        "momentum_agent",
-        "sector_agent",
-        "sentiment_agent"
-      ],
-      "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522164+00:00",
-      "name": "Salesforce",
-      "details": [
-        {
-          "agent": "momentum_agent",
-          "confidence": 0.8,
-          "alert": true,
-          "signals": [
-            {
-              "type": "rsi_oversold",
-              "value": 11.97,
-              "confidence": 0.8
-            },
-            {
-              "type": "below_sma",
-              "confidence": 0.6
-            }
-          ],
-          "price": {
-            "open": 155.35000610351562,
-            "close": 155.35000610351562,
-            "change": -2.30999755859375,
-            "change_pct": -1.47,
-            "high": 160.8000030517578,
-            "low": 155.0,
-            "volume": 9162200,
-            "previous_close": 157.66000366210938
-          },
-          "indicators": {
-            "rsi": 11.97,
-            "macd_signal": null,
-            "sma20": 176.8,
-            "sma50": 205.71
-          },
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:28.074967+00:00"
-        },
-        {
-          "agent": "sector_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "relative_strength_bearish",
-              "vs": "Technology",
-              "relative_strength_pct": -19.98,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": {
-            "symbol": "XLK",
-            "label": "Technology",
-            "stock_return_1mo_pct": -16.0,
-            "benchmark_return_1mo_pct": 3.98
-          },
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:29.265914+00:00"
-        },
-        {
-          "agent": "sentiment_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "analyst_consensus_bullish",
-              "recommendation_mean": 1.69,
-              "recommendation_key": "buy",
-              "num_analysts": 54,
-              "confidence": 0.8090900000000001
-            },
-            {
-              "type": "analyst_upgrade_trend",
-              "upgrades": 1,
-              "downgrades": 0,
-              "confidence": 0.65
-            },
-            {
-              "type": "price_target_upside",
-              "target_mean": 244.93,
-              "current_price": 155.35,
-              "upside_pct": 57.7,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:29.415711+00:00"
-        }
-      ],
-      "reference_price": 155.35000610351562
     },
     {
       "symbol": "6857.T",
@@ -8332,7 +8362,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521823+00:00",
+      "timestamp": "2026-12-22T09:44:45.679387+00:00",
       "name": "Advantest",
       "name_jp": "\u30a2\u30c9\u30d0\u30f3\u30c6\u30b9\u30c8",
       "details": [
@@ -8362,7 +8392,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:53.415826+00:00"
+          "timestamp": "2026-12-22T09:35:40.289221+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8389,7 +8419,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:55.259947+00:00"
+          "timestamp": "2026-12-22T09:35:42.142685+00:00"
         }
       ],
       "reference_price": 28885.0
@@ -8409,7 +8439,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521981+00:00",
+      "timestamp": "2026-12-22T09:44:45.679551+00:00",
       "name": "Tokyo Seimitsu",
       "name_jp": "\u6771\u4eac\u7cbe\u5bc6",
       "details": [
@@ -8439,7 +8469,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:16.415979+00:00"
+          "timestamp": "2026-12-22T09:38:02.428186+00:00"
         },
         {
           "agent": "dd_agent",
@@ -8473,7 +8503,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:17.694816+00:00"
+          "timestamp": "2026-12-22T09:38:03.603804+00:00"
         },
         {
           "agent": "sector_agent",
@@ -8497,7 +8527,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:18.113469+00:00"
+          "timestamp": "2026-12-22T09:38:04.010929+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8517,7 +8547,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:18.361525+00:00"
+          "timestamp": "2026-12-22T09:38:04.241754+00:00"
         }
       ],
       "reference_price": 13250.0
@@ -8537,7 +8567,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522029+00:00",
+      "timestamp": "2026-12-22T09:44:45.679596+00:00",
       "name": "Rohm",
       "name_jp": "\u30ed\u30fc\u30e0",
       "details": [
@@ -8567,7 +8597,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:48.488296+00:00"
+          "timestamp": "2026-12-22T09:38:34.550414+00:00"
         },
         {
           "agent": "sector_agent",
@@ -8591,7 +8621,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:50.154573+00:00"
+          "timestamp": "2026-12-22T09:38:36.246583+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8611,7 +8641,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:50.411733+00:00"
+          "timestamp": "2026-12-22T09:38:36.471334+00:00"
         }
       ],
       "reference_price": 3112.0
@@ -8629,7 +8659,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521986+00:00",
+      "timestamp": "2026-12-22T09:44:45.679556+00:00",
       "name": "Ebara",
       "name_jp": "\u834f\u539f",
       "details": [
@@ -8659,7 +8689,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:19.716837+00:00"
+          "timestamp": "2026-12-22T09:38:05.537017+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8686,7 +8716,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:21.584135+00:00"
+          "timestamp": "2026-12-22T09:38:07.432164+00:00"
         }
       ],
       "reference_price": 3706.0
@@ -8706,7 +8736,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522003+00:00",
+      "timestamp": "2026-12-22T09:44:45.679570+00:00",
       "name": "SBI Holdings",
       "name_jp": "SBI\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -8742,7 +8772,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:30.390632+00:00"
+          "timestamp": "2026-12-22T09:38:16.685061+00:00"
         },
         {
           "agent": "sector_agent",
@@ -8766,7 +8796,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:30.803592+00:00"
+          "timestamp": "2026-12-22T09:38:17.084361+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8786,7 +8816,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:31.058952+00:00"
+          "timestamp": "2026-12-22T09:38:17.306093+00:00"
         }
       ],
       "reference_price": 2670.5
@@ -8807,7 +8837,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522068+00:00",
+      "timestamp": "2026-12-22T09:44:45.679636+00:00",
       "name": "Socionext",
       "name_jp": "\u30bd\u30b7\u30aa\u30cd\u30af\u30b9\u30c8",
       "details": [
@@ -8837,7 +8867,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:17.835345+00:00"
+          "timestamp": "2026-12-22T09:39:04.606226+00:00"
         },
         {
           "agent": "sector_agent",
@@ -8861,7 +8891,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:18.232299+00:00"
+          "timestamp": "2026-12-22T09:39:04.996123+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -8911,7 +8941,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.517521+00:00"
+          "timestamp": "2026-12-22T09:44:45.657405+00:00"
         }
       ],
       "reference_price": 1940.0
@@ -8929,7 +8959,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521972+00:00",
+      "timestamp": "2026-12-22T09:44:45.679541+00:00",
       "name": "DISCO",
       "name_jp": "\u30c7\u30a3\u30b9\u30b3",
       "details": [
@@ -8959,7 +8989,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:09.997290+00:00"
+          "timestamp": "2026-12-22T09:37:56.075019+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -8986,7 +9016,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:11.922047+00:00"
+          "timestamp": "2026-12-22T09:37:57.957758+00:00"
         }
       ],
       "reference_price": 46310.0
@@ -9005,7 +9035,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522152+00:00",
+      "timestamp": "2026-12-22T09:44:45.679720+00:00",
       "name": "Netflix",
       "details": [
         {
@@ -9034,7 +9064,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:20.141011+00:00"
+          "timestamp": "2026-12-22T09:40:07.622894+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -9062,7 +9092,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:20.945832+00:00"
+          "timestamp": "2026-12-22T09:40:08.628827+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9095,7 +9125,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:21.466420+00:00"
+          "timestamp": "2026-12-22T09:40:09.134021+00:00"
         }
       ],
       "reference_price": 63.06999969482422
@@ -9118,7 +9148,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522206+00:00",
+      "timestamp": "2026-12-22T09:44:45.679771+00:00",
       "name": "Arista Networks",
       "details": [
         {
@@ -9155,7 +9185,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:52.068108+00:00"
+          "timestamp": "2026-12-22T09:40:40.307335+00:00"
         },
         {
           "agent": "dd_agent",
@@ -9164,7 +9194,7 @@
           "signals": [
             {
               "type": "potentially_overvalued",
-              "pe_ratio": 61.841824,
+              "pe_ratio": 60.070312,
               "confidence": 0.5
             }
           ],
@@ -9181,7 +9211,7 @@
           "indicators": null,
           "fundamentals": {
             "market_cap": 291429023744.0,
-            "pe_ratio": 61.841824,
+            "pe_ratio": 60.070312,
             "float_shares": 1057442486.0,
             "sector": "Technology",
             "industry": "Computer Hardware",
@@ -9189,7 +9219,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:53.030002+00:00"
+          "timestamp": "2026-12-22T09:40:41.293795+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -9217,7 +9247,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:53.031678+00:00"
+          "timestamp": "2026-12-22T09:40:41.295500+00:00"
         },
         {
           "agent": "sector_agent",
@@ -9241,7 +9271,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:53.426294+00:00"
+          "timestamp": "2026-12-22T09:40:41.680955+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9261,10 +9291,118 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:53.515987+00:00"
+          "timestamp": "2026-12-22T09:40:41.764226+00:00"
         }
       ],
       "reference_price": 230.6699981689453
+    },
+    {
+      "symbol": "TSLA",
+      "action": "BUY",
+      "confidence": 0.62,
+      "signal_count": 4,
+      "alerts": [
+        "momentum_agent"
+      ],
+      "agents": [
+        "dd_agent",
+        "momentum_agent",
+        "sentiment_agent"
+      ],
+      "regime": "neutral",
+      "timestamp": "2026-12-22T09:44:45.679702+00:00",
+      "name": "Tesla",
+      "details": [
+        {
+          "agent": "momentum_agent",
+          "confidence": 0.7,
+          "alert": true,
+          "signals": [
+            {
+              "type": "macd_bullish",
+              "confidence": 0.7
+            },
+            {
+              "type": "above_sma",
+              "confidence": 0.6
+            }
+          ],
+          "price": {
+            "open": 391.5400085449219,
+            "close": 391.5400085449219,
+            "change": -1.78997802734375,
+            "change_pct": -0.46,
+            "high": 406.20001220703125,
+            "low": 391.30999755859375,
+            "volume": 27044200,
+            "previous_close": 393.3299865722656
+          },
+          "indicators": {
+            "rsi": 37.31,
+            "macd_signal": "bullish",
+            "sma20": 384.03,
+            "sma50": 381.78
+          },
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:39:56.494245+00:00"
+        },
+        {
+          "agent": "dd_agent",
+          "confidence": 0.5,
+          "alert": false,
+          "signals": [
+            {
+              "type": "potentially_overvalued",
+              "pe_ratio": 435.04446,
+              "confidence": 0.5
+            }
+          ],
+          "price": {
+            "open": 402.0000915527344,
+            "close": 391.3999938964844,
+            "change": -1.92999267578125,
+            "change_pct": -0.49,
+            "high": 406.20001220703125,
+            "low": 391.30999755859375,
+            "volume": 23669019,
+            "previous_close": 393.3299865722656
+          },
+          "indicators": null,
+          "fundamentals": {
+            "market_cap": 1547662917632.0,
+            "pe_ratio": 435.04446,
+            "float_shares": 2822387756.0,
+            "sector": "Consumer Cyclical",
+            "industry": "Auto Manufacturers",
+            "beta": 1.713
+          },
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:39:57.622759+00:00"
+        },
+        {
+          "agent": "sentiment_agent",
+          "confidence": 0.65,
+          "alert": false,
+          "signals": [
+            {
+              "type": "analyst_upgrade_trend",
+              "upgrades": 2,
+              "downgrades": 1,
+              "confidence": 0.65
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:39:58.628757+00:00"
+        }
+      ],
+      "reference_price": 391.5400085449219
     },
     {
       "symbol": "2502.T",
@@ -9279,7 +9417,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521931+00:00",
+      "timestamp": "2026-12-22T09:44:45.679495+00:00",
       "name": "Asahi Group Holdings",
       "name_jp": "\u30a2\u30b5\u30d2\u30b0\u30eb\u30fc\u30d7\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -9301,7 +9439,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:16.310243+00:00"
+          "timestamp": "2026-12-22T09:37:02.857094+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -9351,7 +9489,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.513717+00:00"
+          "timestamp": "2026-12-22T09:44:45.654577+00:00"
         }
       ],
       "reference_price": 1791.0
@@ -9373,7 +9511,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521977+00:00",
+      "timestamp": "2026-12-22T09:44:45.679546+00:00",
       "name": "SCREEN Holdings",
       "name_jp": "SCREEN\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -9390,7 +9528,7 @@
             }
           ],
           "price": {
-            "open": 7440.0,
+            "open": 7439.0,
             "close": 7342.0,
             "change": -302.0,
             "change_pct": -3.95,
@@ -9403,7 +9541,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:13.252487+00:00"
+          "timestamp": "2026-12-22T09:37:59.272029+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -9434,7 +9572,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:13.254476+00:00"
+          "timestamp": "2026-12-22T09:37:59.273800+00:00"
         },
         {
           "agent": "sector_agent",
@@ -9458,7 +9596,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:14.853394+00:00"
+          "timestamp": "2026-12-22T09:38:00.912093+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9478,10 +9616,119 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:15.080477+00:00"
+          "timestamp": "2026-12-22T09:38:01.135129+00:00"
         }
       ],
       "reference_price": 7363.0
+    },
+    {
+      "symbol": "CRM",
+      "action": "BUY",
+      "confidence": 0.6,
+      "signal_count": 5,
+      "alerts": [
+        "momentum_agent",
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "agents": [
+        "momentum_agent",
+        "sector_agent",
+        "sentiment_agent"
+      ],
+      "regime": "neutral",
+      "timestamp": "2026-12-22T09:44:45.679730+00:00",
+      "name": "Salesforce",
+      "details": [
+        {
+          "agent": "momentum_agent",
+          "confidence": 0.8,
+          "alert": true,
+          "signals": [
+            {
+              "type": "rsi_oversold",
+              "value": 11.97,
+              "confidence": 0.8
+            },
+            {
+              "type": "below_sma",
+              "confidence": 0.6
+            }
+          ],
+          "price": {
+            "open": 155.35000610351562,
+            "close": 155.35000610351562,
+            "change": -2.30999755859375,
+            "change_pct": -1.47,
+            "high": 160.8000030517578,
+            "low": 155.0,
+            "volume": 9162200,
+            "previous_close": 157.66000366210938
+          },
+          "indicators": {
+            "rsi": 11.97,
+            "macd_signal": null,
+            "sma20": 176.8,
+            "sma50": 205.71
+          },
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:15.835404+00:00"
+        },
+        {
+          "agent": "sector_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "relative_strength_bearish",
+              "vs": "Technology",
+              "relative_strength_pct": -19.98,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": {
+            "symbol": "XLK",
+            "label": "Technology",
+            "stock_return_1mo_pct": -16.0,
+            "benchmark_return_1mo_pct": 3.98
+          },
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:17.225395+00:00"
+        },
+        {
+          "agent": "sentiment_agent",
+          "confidence": 1.0,
+          "alert": true,
+          "signals": [
+            {
+              "type": "analyst_consensus_bullish",
+              "recommendation_mean": 1.69,
+              "recommendation_key": "buy",
+              "num_analysts": 54,
+              "confidence": 0.8090900000000001
+            },
+            {
+              "type": "price_target_upside",
+              "target_mean": 244.93,
+              "current_price": 155.35,
+              "upside_pct": 57.7,
+              "confidence": 1.0
+            }
+          ],
+          "price": null,
+          "indicators": null,
+          "fundamentals": null,
+          "benchmark": null,
+          "forecast": null,
+          "timestamp": "2026-12-22T09:40:17.342658+00:00"
+        }
+      ],
+      "reference_price": 155.35000610351562
     },
     {
       "symbol": "8001.T",
@@ -9499,7 +9746,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521849+00:00",
+      "timestamp": "2026-12-22T09:44:45.679414+00:00",
       "name": "Itochu",
       "name_jp": "\u4f0a\u85e4\u5fe0\u5546\u4e8b",
       "details": [
@@ -9532,7 +9779,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:22.048067+00:00"
+          "timestamp": "2026-12-22T09:36:09.498792+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9552,7 +9799,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:24.014483+00:00"
+          "timestamp": "2026-12-22T09:36:11.437077+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -9602,7 +9849,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.511749+00:00"
+          "timestamp": "2026-12-22T09:44:45.653101+00:00"
         }
       ],
       "reference_price": 2361.0
@@ -9623,7 +9870,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521922+00:00",
+      "timestamp": "2026-12-22T09:44:45.679486+00:00",
       "name": "Japan Airlines",
       "name_jp": "\u65e5\u672c\u822a\u7a7a",
       "details": [
@@ -9660,7 +9907,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:08.100728+00:00"
+          "timestamp": "2026-12-22T09:36:54.576169+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9680,7 +9927,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:09.901071+00:00"
+          "timestamp": "2026-12-22T09:36:56.391084+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -9730,7 +9977,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.513279+00:00"
+          "timestamp": "2026-12-22T09:44:45.654233+00:00"
         }
       ],
       "reference_price": 3751.0
@@ -9753,7 +10000,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522121+00:00",
+      "timestamp": "2026-12-22T09:44:45.679689+00:00",
       "name": "Timee",
       "name_jp": "\u30bf\u30a4\u30df\u30fc",
       "details": [
@@ -9791,7 +10038,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:57.088116+00:00"
+          "timestamp": "2026-12-22T09:39:43.878232+00:00"
         },
         {
           "agent": "sector_agent",
@@ -9815,7 +10062,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:58.625750+00:00"
+          "timestamp": "2026-12-22T09:39:45.479617+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9835,7 +10082,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:58.941959+00:00"
+          "timestamp": "2026-12-22T09:39:45.708389+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -9885,7 +10132,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.518532+00:00"
+          "timestamp": "2026-12-22T09:44:45.658173+00:00"
         }
       ],
       "reference_price": 1797.0
@@ -9906,7 +10153,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522126+00:00",
+      "timestamp": "2026-12-22T09:44:45.679694+00:00",
       "name": "Microsoft",
       "details": [
         {
@@ -9942,7 +10189,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:03.493152+00:00"
+          "timestamp": "2026-12-22T09:39:50.208614+00:00"
         },
         {
           "agent": "sector_agent",
@@ -9966,7 +10213,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:04.760284+00:00"
+          "timestamp": "2026-12-22T09:39:51.495490+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -9993,7 +10240,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:04.885226+00:00"
+          "timestamp": "2026-12-22T09:39:51.611502+00:00"
         }
       ],
       "reference_price": 458.760009765625
@@ -10016,7 +10263,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522202+00:00",
+      "timestamp": "2026-12-22T09:44:45.679766+00:00",
       "name": "Axon Enterprise",
       "details": [
         {
@@ -10053,7 +10300,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:48.873451+00:00"
+          "timestamp": "2026-12-22T09:40:37.123323+00:00"
         },
         {
           "agent": "dd_agent",
@@ -10062,7 +10309,7 @@
           "signals": [
             {
               "type": "potentially_overvalued",
-              "pe_ratio": 134.6707,
+              "pe_ratio": 133.46109,
               "confidence": 0.5
             }
           ],
@@ -10079,7 +10326,7 @@
           "indicators": null,
           "fundamentals": {
             "market_cap": 36299448320.0,
-            "pe_ratio": 134.6707,
+            "pe_ratio": 133.46109,
             "float_shares": 77397721.0,
             "sector": "Industrials",
             "industry": "Aerospace & Defense",
@@ -10087,7 +10334,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:49.797462+00:00"
+          "timestamp": "2026-12-22T09:40:38.081396+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -10115,7 +10362,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:49.799164+00:00"
+          "timestamp": "2026-12-22T09:40:38.083099+00:00"
         },
         {
           "agent": "sector_agent",
@@ -10139,7 +10386,7 @@
             "benchmark_return_1mo_pct": 2.97
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:50.715076+00:00"
+          "timestamp": "2026-12-22T09:40:38.980776+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -10159,7 +10406,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:50.804474+00:00"
+          "timestamp": "2026-12-22T09:40:39.070747+00:00"
         }
       ],
       "reference_price": 445.760009765625
@@ -10180,7 +10427,7 @@
         "pattern_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521903+00:00",
+      "timestamp": "2026-12-22T09:44:45.679467+00:00",
       "name": "Denso",
       "name_jp": "\u30c7\u30f3\u30bd\u30fc",
       "details": [
@@ -10210,7 +10457,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:54.529806+00:00"
+          "timestamp": "2026-12-22T09:36:41.664993+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -10245,7 +10492,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:54.531791+00:00"
+          "timestamp": "2026-12-22T09:36:41.666748+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -10273,7 +10520,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:55.905535+00:00"
+          "timestamp": "2026-12-22T09:36:42.937638+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -10323,7 +10570,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.512721+00:00"
+          "timestamp": "2026-12-22T09:44:45.653836+00:00"
         }
       ],
       "reference_price": 2034.0
@@ -10344,7 +10591,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521783+00:00",
+      "timestamp": "2026-12-22T09:44:45.679345+00:00",
       "name": "Fast Retailing",
       "name_jp": "\u30d5\u30a1\u30fc\u30b9\u30c8\u30ea\u30c6\u30a4\u30ea\u30f3\u30b0",
       "details": [
@@ -10372,7 +10619,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:32.442151+00:00"
+          "timestamp": "2026-12-22T09:35:19.028557+00:00"
         },
         {
           "agent": "sector_agent",
@@ -10396,7 +10643,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:32.856761+00:00"
+          "timestamp": "2026-12-22T09:35:19.434396+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -10416,7 +10663,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:33.116590+00:00"
+          "timestamp": "2026-12-22T09:35:19.662422+00:00"
         }
       ],
       "reference_price": 77250.0
@@ -10437,7 +10684,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522038+00:00",
+      "timestamp": "2026-12-22T09:44:45.679605+00:00",
       "name": "Toray Industries",
       "name_jp": "\u6771\u30ec",
       "details": [
@@ -10470,7 +10717,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:54.848798+00:00"
+          "timestamp": "2026-12-22T09:38:40.965443+00:00"
         },
         {
           "agent": "sector_agent",
@@ -10494,7 +10741,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:56.468190+00:00"
+          "timestamp": "2026-12-22T09:38:42.598593+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -10514,7 +10761,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:56.728691+00:00"
+          "timestamp": "2026-12-22T09:38:42.827304+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -10564,7 +10811,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.516543+00:00"
+          "timestamp": "2026-12-22T09:44:45.656693+00:00"
         }
       ],
       "reference_price": 1462.5
@@ -10585,7 +10832,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522012+00:00",
+      "timestamp": "2026-12-22T09:44:45.679579+00:00",
       "name": "Fujikura",
       "name_jp": "\u30d5\u30b8\u30af\u30e9",
       "details": [
@@ -10615,7 +10862,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:35.597587+00:00"
+          "timestamp": "2026-12-22T09:38:21.748727+00:00"
         },
         {
           "agent": "sector_agent",
@@ -10639,7 +10886,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:37.269812+00:00"
+          "timestamp": "2026-12-22T09:38:23.424848+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -10666,7 +10913,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:37.520427+00:00"
+          "timestamp": "2026-12-22T09:38:23.649202+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -10716,143 +10963,10 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.515768+00:00"
+          "timestamp": "2026-12-22T09:44:45.656119+00:00"
         }
       ],
       "reference_price": 2403.0
-    },
-    {
-      "symbol": "UBER",
-      "action": "BUY",
-      "confidence": 0.55,
-      "signal_count": 6,
-      "alerts": [
-        "momentum_agent",
-        "sector_agent",
-        "sentiment_agent"
-      ],
-      "agents": [
-        "momentum_agent",
-        "news_scanner",
-        "sector_agent",
-        "sentiment_agent"
-      ],
-      "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522184+00:00",
-      "name": "Uber Technologies",
-      "details": [
-        {
-          "agent": "momentum_agent",
-          "confidence": 0.8,
-          "alert": true,
-          "signals": [
-            {
-              "type": "rsi_oversold",
-              "value": 25.91,
-              "confidence": 0.8
-            },
-            {
-              "type": "below_sma",
-              "confidence": 0.6
-            }
-          ],
-          "price": {
-            "open": 60.41999816894531,
-            "close": 60.41999816894531,
-            "change": 0.589996337890625,
-            "change_pct": 0.99,
-            "high": 60.87200164794922,
-            "low": 59.83000183105469,
-            "volume": 21935400,
-            "previous_close": 59.83000183105469
-          },
-          "indicators": {
-            "rsi": 25.91,
-            "macd_signal": null,
-            "sma20": 62.68,
-            "sma50": 66.11
-          },
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:38.502772+00:00"
-        },
-        {
-          "agent": "news_scanner",
-          "confidence": 0.27,
-          "alert": false,
-          "signals": [
-            {
-              "type": "news_sentiment",
-              "direction": "positive",
-              "avg_sentiment": 0.133,
-              "confidence": 0.27,
-              "keywords": [
-                "partnership",
-                "upgrade"
-              ]
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:38.723773+00:00"
-        },
-        {
-          "agent": "sector_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "relative_strength_bearish",
-              "vs": "Technology",
-              "relative_strength_pct": -9.68,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": {
-            "symbol": "XLK",
-            "label": "Technology",
-            "stock_return_1mo_pct": -5.7,
-            "benchmark_return_1mo_pct": 3.98
-          },
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:39.733592+00:00"
-        },
-        {
-          "agent": "sentiment_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "analyst_consensus_bullish",
-              "recommendation_mean": 1.67,
-              "recommendation_key": "buy",
-              "num_analysts": 46,
-              "confidence": 0.8333299999999999
-            },
-            {
-              "type": "price_target_upside",
-              "target_mean": 94.92,
-              "current_price": 60.42,
-              "upside_pct": 57.1,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:39.825147+00:00"
-        }
-      ],
-      "reference_price": 60.41999816894531
     },
     {
       "symbol": "9432.T",
@@ -10868,7 +10982,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521816+00:00",
+      "timestamp": "2026-12-22T09:44:45.679380+00:00",
       "name": "Nippon Telegraph & Telephone",
       "name_jp": "\u65e5\u672c\u96fb\u4fe1\u96fb\u8a71",
       "details": [
@@ -10906,7 +11020,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:46.974382+00:00"
+          "timestamp": "2026-12-22T09:35:33.770932+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -10934,7 +11048,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:48.087953+00:00"
+          "timestamp": "2026-12-22T09:35:35.075309+00:00"
         },
         {
           "agent": "sector_agent",
@@ -10958,7 +11072,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:46:48.503341+00:00"
+          "timestamp": "2026-12-22T09:35:35.481977+00:00"
         }
       ],
       "reference_price": 179.60000610351562
@@ -10979,7 +11093,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521999+00:00",
+      "timestamp": "2026-12-22T09:44:45.679566+00:00",
       "name": "Nidec",
       "name_jp": "\u30cb\u30c7\u30c3\u30af",
       "details": [
@@ -11013,7 +11127,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:26.133656+00:00"
+          "timestamp": "2026-12-22T09:38:12.080018+00:00"
         },
         {
           "agent": "sector_agent",
@@ -11037,7 +11151,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:49:27.728604+00:00"
+          "timestamp": "2026-12-22T09:38:13.836824+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -11087,7 +11201,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.515480+00:00"
+          "timestamp": "2026-12-22T09:44:45.655902+00:00"
         }
       ],
       "reference_price": 2129.0
@@ -11111,7 +11225,7 @@
         "sector_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522059+00:00",
+      "timestamp": "2026-12-22T09:44:45.679628+00:00",
       "name": "Plaid",
       "name_jp": "\u30d7\u30ec\u30a4\u30c9",
       "details": [
@@ -11134,14 +11248,14 @@
             "change_pct": 4.35,
             "high": 195.0,
             "low": 173.0,
-            "volume": 1940000,
+            "volume": 1677100,
             "previous_close": 184.0
           },
           "indicators": null,
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:10.477761+00:00"
+          "timestamp": "2026-12-22T09:38:56.799305+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -11177,7 +11291,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:10.479789+00:00"
+          "timestamp": "2026-12-22T09:38:56.801085+00:00"
         },
         {
           "agent": "dd_agent",
@@ -11197,7 +11311,7 @@
             "change_pct": 4.35,
             "high": 195.0,
             "low": 173.0,
-            "volume": 1940000,
+            "volume": 1677100,
             "previous_close": 184.0
           },
           "indicators": null,
@@ -11211,7 +11325,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:11.624156+00:00"
+          "timestamp": "2026-12-22T09:38:58.345731+00:00"
         },
         {
           "agent": "sector_agent",
@@ -11235,7 +11349,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:12.024246+00:00"
+          "timestamp": "2026-12-22T09:38:58.739193+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -11285,7 +11399,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.517270+00:00"
+          "timestamp": "2026-12-22T09:44:45.657219+00:00"
         }
       ],
       "reference_price": 191.0
@@ -11305,7 +11419,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522130+00:00",
+      "timestamp": "2026-12-22T09:44:45.679698+00:00",
       "name": "Alphabet",
       "details": [
         {
@@ -11334,7 +11448,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:06.152877+00:00"
+          "timestamp": "2026-12-22T09:39:52.821174+00:00"
         },
         {
           "agent": "sector_agent",
@@ -11358,7 +11472,7 @@
             "benchmark_return_1mo_pct": 11.59
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:07.862315+00:00"
+          "timestamp": "2026-12-22T09:39:55.171490+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -11391,7 +11505,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:07.989540+00:00"
+          "timestamp": "2026-12-22T09:39:55.288384+00:00"
         }
       ],
       "reference_price": 290.1600036621094
@@ -11414,7 +11528,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522193+00:00",
+      "timestamp": "2026-12-22T09:44:45.679757+00:00",
       "name": "Palantir Technologies",
       "details": [
         {
@@ -11447,7 +11561,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:43.600514+00:00"
+          "timestamp": "2026-12-22T09:40:31.901137+00:00"
         },
         {
           "agent": "dd_agent",
@@ -11456,7 +11570,7 @@
           "signals": [
             {
               "type": "potentially_overvalued",
-              "pe_ratio": 138.95302,
+              "pe_ratio": 136.21053,
               "confidence": 0.5
             }
           ],
@@ -11467,13 +11581,13 @@
             "change_pct": 1.35,
             "high": 210.97000122070312,
             "low": 204.7100067138672,
-            "volume": 17821704,
+            "volume": 17821904,
             "previous_close": 204.25999450683594
           },
           "indicators": null,
           "fundamentals": {
             "market_cap": 498862358528.0,
-            "pe_ratio": 138.95302,
+            "pe_ratio": 136.21053,
             "float_shares": 2115032788.0,
             "sector": "Technology",
             "industry": "Software - Infrastructure",
@@ -11481,7 +11595,7 @@
           },
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:44.540483+00:00"
+          "timestamp": "2026-12-22T09:40:32.929890+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -11509,7 +11623,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:44.542253+00:00"
+          "timestamp": "2026-12-22T09:40:32.931586+00:00"
         },
         {
           "agent": "sector_agent",
@@ -11533,7 +11647,7 @@
             "benchmark_return_1mo_pct": 3.98
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:44.938042+00:00"
+          "timestamp": "2026-12-22T09:40:33.315111+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -11553,7 +11667,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:51:45.029005+00:00"
+          "timestamp": "2026-12-22T09:40:33.394664+00:00"
         }
       ],
       "reference_price": 207.0399932861328
@@ -11573,7 +11687,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521926+00:00",
+      "timestamp": "2026-12-22T09:44:45.679491+00:00",
       "name": "ANA Holdings",
       "name_jp": "ANA\u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -11606,7 +11720,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:11.232112+00:00"
+          "timestamp": "2026-12-22T09:36:57.680898+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -11634,7 +11748,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:12.396032+00:00"
+          "timestamp": "2026-12-22T09:36:58.920962+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -11654,7 +11768,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:48:13.046253+00:00"
+          "timestamp": "2026-12-22T09:36:59.551897+00:00"
         },
         {
           "agent": "kronos_agent",
@@ -11704,7 +11818,7 @@
             "last_bar_date": "2026-12-22",
             "context_bars": 200
           },
-          "timestamp": "2026-12-22T06:55:40.513496+00:00"
+          "timestamp": "2026-12-22T09:44:45.654391+00:00"
         }
       ],
       "reference_price": 3589.0
@@ -11727,7 +11841,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522064+00:00",
+      "timestamp": "2026-12-22T09:44:45.679632+00:00",
       "name": "Sansan",
       "details": [
         {
@@ -11749,14 +11863,14 @@
             "change_pct": -3.4,
             "high": 1944.0,
             "low": 1855.0,
-            "volume": 504300,
+            "volume": 416500,
             "previous_close": 1940.0
           },
           "indicators": null,
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:13.538210+00:00"
+          "timestamp": "2026-12-22T09:39:00.191248+00:00"
         },
         {
           "agent": "momentum_agent",
@@ -11787,7 +11901,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:13.540198+00:00"
+          "timestamp": "2026-12-22T09:39:00.193090+00:00"
         },
         {
           "agent": "pattern_agent",
@@ -11813,7 +11927,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:14.755070+00:00"
+          "timestamp": "2026-12-22T09:39:01.443194+00:00"
         },
         {
           "agent": "sector_agent",
@@ -11837,7 +11951,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:15.156427+00:00"
+          "timestamp": "2026-12-22T09:39:01.835047+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -11864,7 +11978,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:50:15.409283+00:00"
+          "timestamp": "2026-12-22T09:39:02.063513+00:00"
         }
       ],
       "reference_price": 1867.0
@@ -11883,7 +11997,7 @@
         "sentiment_agent"
       ],
       "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.521882+00:00",
+      "timestamp": "2026-12-22T09:44:45.679435+00:00",
       "name": "Panasonic Holdings",
       "name_jp": "\u30d1\u30ca\u30bd\u30cb\u30c3\u30af \u30db\u30fc\u30eb\u30c7\u30a3\u30f3\u30b0\u30b9",
       "details": [
@@ -11916,7 +12030,7 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:35.159854+00:00"
+          "timestamp": "2026-12-22T09:36:22.349012+00:00"
         },
         {
           "agent": "sector_agent",
@@ -11940,7 +12054,7 @@
             "benchmark_return_1mo_pct": 4.04
           },
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:36.901659+00:00"
+          "timestamp": "2026-12-22T09:36:24.030259+00:00"
         },
         {
           "agent": "sentiment_agent",
@@ -11967,94 +12081,17 @@
           "fundamentals": null,
           "benchmark": null,
           "forecast": null,
-          "timestamp": "2026-12-22T06:47:37.147418+00:00"
+          "timestamp": "2026-12-22T09:36:24.261971+00:00"
         }
       ],
       "reference_price": 2933.5
-    },
-    {
-      "symbol": "NVDA",
-      "action": "BUY",
-      "confidence": 0.5,
-      "signal_count": 4,
-      "alerts": [
-        "sector_agent",
-        "sentiment_agent"
-      ],
-      "agents": [
-        "sector_agent",
-        "sentiment_agent"
-      ],
-      "regime": "neutral",
-      "timestamp": "2026-12-22T06:55:40.522138+00:00",
-      "name": "NVIDIA",
-      "details": [
-        {
-          "agent": "sector_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "relative_strength_bearish",
-              "vs": "Technology",
-              "relative_strength_pct": -18.15,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": {
-            "symbol": "XLK",
-            "label": "Technology",
-            "stock_return_1mo_pct": -14.17,
-            "benchmark_return_1mo_pct": 3.98
-          },
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:13.574822+00:00"
-        },
-        {
-          "agent": "sentiment_agent",
-          "confidence": 1.0,
-          "alert": true,
-          "signals": [
-            {
-              "type": "analyst_consensus_bullish",
-              "recommendation_mean": 1.66,
-              "recommendation_key": "buy",
-              "num_analysts": 58,
-              "confidence": 0.83846
-            },
-            {
-              "type": "analyst_downgrade_trend",
-              "upgrades": 0,
-              "downgrades": 3,
-              "confidence": 0.95
-            },
-            {
-              "type": "price_target_upside",
-              "target_mean": 231.21,
-              "current_price": 141.44,
-              "upside_pct": 63.5,
-              "confidence": 1.0
-            }
-          ],
-          "price": null,
-          "indicators": null,
-          "fundamentals": null,
-          "benchmark": null,
-          "forecast": null,
-          "timestamp": "2026-12-22T06:51:13.697261+00:00"
-        }
-      ],
-      "reference_price": 141.44000244140625
     }
   ],
   "total_recommendations": 102,
   "learning_stats": {
     "total_recommendations_logged": 5000,
-    "resolved_recommendations": 2408,
-    "correct_recommendations": 1048,
+    "resolved_recommendations": 2347,
+    "correct_recommendations": 1021,
     "accuracy_pct": 43.5,
     "total_signal_predictions_logged": 5000,
     "resolved_signal_predictions": 0
@@ -12062,9 +12099,9 @@
   "track_record": {
     "horizon": "~1 trading session",
     "dedupe": "same signal on the same stock counted once per day",
-    "tracking_since": "2026-12-17T03:21:09.495887+00:00",
+    "tracking_since": "2026-12-17T04:18:49.322267+00:00",
     "pending_signals": 5000,
-    "pending_recommendations": 1413,
+    "pending_recommendations": 1515,
     "overall_signals": {
       "n": 0,
       "win_rate_pct": null,
@@ -12073,18 +12110,18 @@
     "by_action": {
       "BUY": {
         "n": 323,
-        "win_rate_pct": 57.6,
-        "avg_return_pct": 0.88
+        "win_rate_pct": 55.7,
+        "avg_return_pct": 0.79
       },
       "SELL": {
-        "n": 101,
-        "win_rate_pct": 50.5,
-        "avg_return_pct": -0.12
+        "n": 99,
+        "win_rate_pct": 52.5,
+        "avg_return_pct": -0.04
       },
       "WATCH": {
-        "n": 233,
-        "win_rate_pct": 46.8,
-        "avg_return_pct": 0.28
+        "n": 231,
+        "win_rate_pct": 43.7,
+        "avg_return_pct": 0.16
       }
     },
     "by_signal": [],
@@ -12108,7 +12145,7 @@
         "alerts": 11
       },
       "sentiment_agent": {
-        "results": 86,
+        "results": 87,
         "alerts": 66
       },
       "sector_agent": {
@@ -12134,7 +12171,7 @@
       "forecast": 88,
       "signals": 29,
       "skipped": {},
-      "seconds": 191.6
+      "seconds": 208.5
     }
   }
 }
