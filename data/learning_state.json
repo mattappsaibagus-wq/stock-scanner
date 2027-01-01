@@ -114,79 +114,79 @@
   },
   "agent_stats": {
     "dd_agent": {
-      "samples": 14593,
+      "samples": 14613,
       "wins": 6046,
       "win_rate": 0.414,
       "avg_return": 0.127
     },
     "sentiment_agent": {
-      "samples": 70893,
+      "samples": 71033,
       "wins": 28431,
-      "win_rate": 0.401,
+      "win_rate": 0.4,
       "avg_return": -0.063
     },
     "momentum_agent": {
-      "samples": 55523,
+      "samples": 55629,
       "wins": 23029,
-      "win_rate": 0.415,
+      "win_rate": 0.414,
       "avg_return": -0.018
     },
     "early_detector": {
-      "samples": 21543,
+      "samples": 21558,
       "wins": 9624,
-      "win_rate": 0.447,
+      "win_rate": 0.446,
       "avg_return": 0.342
     },
     "sector_agent": {
-      "samples": 39549,
+      "samples": 39628,
       "wins": 16114,
       "win_rate": 0.407,
       "avg_return": -0.035
     },
     "news_scanner": {
-      "samples": 4054,
+      "samples": 4066,
       "wins": 1484,
-      "win_rate": 0.366,
-      "avg_return": 0.183
+      "win_rate": 0.365,
+      "avg_return": 0.182
     },
     "pattern_agent": {
-      "samples": 11087,
+      "samples": 11114,
       "wins": 4386,
-      "win_rate": 0.396,
+      "win_rate": 0.395,
       "avg_return": -0.062
     },
     "kronos_agent": {
-      "samples": 23169,
+      "samples": 23197,
       "wins": 10863,
-      "win_rate": 0.469,
+      "win_rate": 0.468,
       "avg_return": 0.091
     }
   },
   "calibration": {
     "bins": {
       "3": {
-        "n": 190,
+        "n": 380,
         "mean_conf": 0.662,
         "mean_acc": 0.0
       },
       "2": {
-        "n": 53,
+        "n": 106,
         "mean_conf": 0.522,
         "mean_acc": 0.0
       },
       "4": {
-        "n": 173,
+        "n": 346,
         "mean_conf": 0.928,
         "mean_acc": 0.0
       },
       "1": {
-        "n": 10,
-        "mean_conf": 0.234,
+        "n": 21,
+        "mean_conf": 0.232,
         "mean_acc": 0.0
       }
     },
-    "ece": 0.7425,
-    "n": 426
+    "ece": 0.7419,
+    "n": 853
   },
   "accuracy_history": [
     {
@@ -6387,7 +6387,7 @@
         "support_bounce": 0.5572,
         "price_target_downside": 0.5681
       },
-      "sample_size": 426
+      "sample_size": 853
     }
   ]
 }
